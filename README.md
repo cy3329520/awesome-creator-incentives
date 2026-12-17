@@ -1,0 +1,221 @@
+# Awesome Creator Incentives
+
+A structured, source-backed directory of creator incentive programs: creation contests, revenue-share programs, bounties, grants, and platform incentive schemes across video, fiction, games, and open source.
+
+中文版：[README.zh-CN.md](README.zh-CN.md)
+
+## Why this exists
+
+Creator money is scattered: a contest here, a revenue-share threshold there, a bounty board somewhere else. Rules change, old guides keep quoting retired thresholds, and prize pools are often announced without a durable record. This repo keeps one machine-readable dataset ([`data/programs.json`](data/programs.json)) where every entry carries its sources and a last-verified date, plus small zero-dependency tools to validate it, render these tables, and list what expires soon.
+
+## Rules of this list
+
+- **No invented numbers.** If a prize pool, deadline, or entry URL was not found in a source, the field is `null` and the notes say so.
+- **Every entry has sources.** Official pages preferred; secondary reporting is labelled as such in the notes.
+- **Ended programs stay.** They are marked `ended` so nobody plans around retired rules.
+- **Dates are re-verified.** `lastVerified` is the day a human or agent last checked the sources, not the day the program launched.
+
+## Programs
+
+<!-- programs-table:start -->
+| Program | Platform | Type | Status | Deadline | Prize pool / share | Sources |
+|---|---|---|---|---|---|---|
+| [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
+| Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
+| [Petit Planet Creator Incentive Program (Seasonal Creation Event S1)](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
+| [bilibili Creation Incentive Program](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
+| [CrazyGames Developer Revenue Share](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
+| [make.fun Coding Bounties](https://make.fun/how-it-works) | make.fun | bounty | active | — | — | [1](https://make.fun/how-it-works) [2](https://make.fun/about) |
+| [OpenAI Codex for Open Source](https://openai.com/form/codex-for-oss/) | OpenAI | grant | active | — | Codex Open Source Fund of USD 1 million for API credits; selected maintainers may also receive 6 months of ChatGPT Pro with Codex and conditional Codex Security access | [1](https://openai.com/form/codex-for-oss/) [2](https://learn.chatgpt.com/community/codex-for-oss) [3](https://learn.chatgpt.com/docs/codex-for-oss-terms) |
+| Playgama Developer Revenue Share | Playgama | revenue-share | active | — | — | [1](https://playgama.com/blog/business-faqs/what-revenue-share-do-html5-game-portals/) [2](https://publishers.bitbite.games/guides/publish-on-playgama/) |
+| [TapTap Mini-Game Ad Monetization (IAA)](https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/) | TapTap | revenue-share | active | — | — | [1](https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/) [2](https://developer.taptap.cn/minigameapidoc/tap-operation/operation-standards/minigame-ad-policy/) |
+| [TikTok Creator Rewards Program](https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program) | TikTok | revenue-share | active | — | — | [1](https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program) [2](https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-br/en) |
+| [Toutiao Creator Plan & Video Creation Incentive](https://baike.toutiao.com/detail/242/255/0) | Toutiao (今日头条) | revenue-share | active | — | — | [1](https://noobclaw.com/cn/blog/toutiao-matrix-monetization-models-2026/) [2](https://www.woshizmt.cn/category/toutiao/3445.html) |
+| [Wavedash Creator Fund](https://docs.wavedash.com/publishing/creator-fund) | Wavedash | revenue-share | active | — | — | [1](https://docs.wavedash.com/publishing/creator-fund) [2](https://wavedash.com/newsroom/creator-fund) |
+| X Original Content Rewards | X | revenue-share | active | — | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://supabird.io/articles/x-monetization-impression-follower-requirements) |
+| [YouTube Partner Program](https://support.google.com/youtube/answer/72851?hl=en-IN) | YouTube | revenue-share | active | — | — | [1](https://support.google.com/youtube/answer/72851?hl=en-IN) |
+| X Creator Revenue Sharing (ended) | X | revenue-share | ended | 2026-09-07 | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://flottra.com/blog/x-creator-revenue-sharing-requirements) |
+| 2026 Baidu Creator Contest | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
+<!-- programs-table:end -->
+
+## Details
+
+<!-- programs-sections:start -->
+### Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)
+
+- Platform: Fanqie Novel · Type: incentive · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Signed, exclusive, first-published original long-form web novels on Fanqie. Attendance award tiers depend on monthly valid update volume and listening/reading revenue share thresholds; see official rules.
+- How to join: No separate application for the 2026 benefits edition: qualifying signed works are paid automatically with monthly royalties, per the official announcement.
+- Entry: https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37
+- Sources: https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37 · https://www.liezhe.com/fanqie-xiaoshuo/
+- Notes: Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null.
+
+### Baidu AI Interactive Drama Creation Contest
+
+- Platform: Baidu / Baijiahao · Type: contest · Status: active · Deadline: 2027-01-23 · Last verified: 2026-12-17
+- Prize pool / share: Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found
+- Eligibility: Open to creators in three tracks: script writing, finished-work creation, and IP co-creation. Campus and social tracks reported.
+- How to join: Register and submit during the entry window (reported 2026-10-23 to 2027-01-23); submissions reviewed on a rolling basis.
+- Sources: https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html
+- Notes: Only secondary reporting found; official entry URL unknown (null). Verify dates and prizes on Baijiahao's official channels before investing production time.
+
+### Petit Planet Creator Incentive Program (Seasonal Creation Event S1)
+
+- Platform: HoYoverse / Petit Planet · Type: incentive · Status: active · Deadline: 2027-01-31 · Last verified: 2026-12-17
+- Prize pool / share: USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards
+- Eligibility: Original Petit Planet content; cash-pool entry bars reported as 3,000+ valid views (long-form video), 8,000+ valid views (short-form video), or 100+ valid likes (image post). Check the official rules for region/age limits.
+- How to join: Publish eligible content on the listed platforms, then submit the link through the official event/incentive form before the deadline.
+- Entry: https://planet.hoyoverse.com/m/en-us/news/167638
+- Sources: https://planet.hoyoverse.com/m/en-us/news/167638 · https://petitplanethq.com/seasonal-creation-event/
+- Notes: Submission period 2026-12-04 to 2027-01-31 (23:59 UTC+8 per secondary guides). Prize pool split details come from secondary summaries of the official announcement; confirm on the official page before relying on amounts.
+
+### bilibili Creation Incentive Program
+
+- Platform: bilibili · Type: incentive · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Personal creators (not enterprise/blue-V or memorial accounts, not banned). Reported current video-incentive bar: rights level >= 3 and credit score >= 80; older rules referenced creativity/influence score 55. Confirm on the in-account incentive page.
+- How to join: Apply in Creator Center > Creation Incentive; review reported as 3 working days.
+- Entry: https://www.bilibili.com/opus/1198858284376784900
+- Sources: https://www.bilibili.com/opus/1198858284376784900 · https://www.bilibili.com/opus/77399369418311052
+- Notes: Ongoing program; payout formula and any pool are not published as a single figure, so prizePool and deadline are null.
+
+### CrazyGames Developer Revenue Share
+
+- Platform: CrazyGames · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Games reaching Full Launch with the CrazyGames SDK integrated and ads only through the SDK. Compensation is calculated monthly from traffic and ad performance; no fixed percentage is published in the main developer docs. Optional 2-month web exclusivity adds 50% compensation.
+- How to join: Submit through the CrazyGames developer portal, pass QA/Basic Launch, then Full Launch with SDK ads.
+- Entry: https://developer.crazygames.com
+- Sources: https://manalens.dev/stores/crazygames · https://files.crazygames.com/documents/developer_terms_20230414.pdf
+- Notes: Monthly payouts once balance reaches EUR 100 per secondary summaries of official docs. Percentage unpublished, prizePool null.
+
+### make.fun Coding Bounties
+
+- Platform: make.fun · Type: bounty · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Per-bounty rules. Many bounties are free to enter; some charge an entry fee that joins the reward escrow. Entries are a public repository at one commit plus AI session transcripts.
+- How to join: Pick an open bounty, build with a coding agent, submit the public repo and transcripts before that bounty's deadline; top-ranked entrants claim USDC on Solana to their own wallet.
+- Entry: https://make.fun/how-it-works
+- Sources: https://make.fun/how-it-works · https://make.fun/about
+- Notes: Each bounty has its own reward and deadline, so prizePool and deadline are null at program level. Official pages state most entrants win nothing; treat as a contest, not income.
+
+### OpenAI Codex for Open Source
+
+- Platform: OpenAI · Type: grant · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: Codex Open Source Fund of USD 1 million for API credits; selected maintainers may also receive 6 months of ChatGPT Pro with Codex and conditional Codex Security access
+- Eligibility: Primary or core maintainers of active, widely used public open-source projects. OpenAI reviews repository usage, ecosystem importance, evidence of active maintenance, and maintainer role/permissions. No public star threshold is stated on the official pages.
+- How to join: Apply through the official form with a ChatGPT account email, public GitHub username and repository URL, maintainer role, and OpenAI Organization ID. Reviewed on a rolling basis.
+- Entry: https://openai.com/form/codex-for-oss/
+- Sources: https://openai.com/form/codex-for-oss/ · https://learn.chatgpt.com/community/codex-for-oss · https://learn.chatgpt.com/docs/codex-for-oss-terms
+- Notes: No fixed deadline published (rolling review), so deadline is null. Benefits are discretionary per program terms; submission does not guarantee selection.
+
+### Playgama Developer Revenue Share
+
+- Platform: Playgama · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: HTML5 games submitted through Playgama's developer portal with the Bridge SDK; review and qualification apply. Reported shares: 50% of net revenue on playgama.com/partner iframe network; tiered 70%/80%/90% on third-party partner distribution; USD 100 withdrawal threshold.
+- How to join: Register as a developer, integrate Bridge, submit the game build for review/qualification.
+- Sources: https://playgama.com/blog/business-faqs/what-revenue-share-do-html5-game-portals/ · https://publishers.bitbite.games/guides/publish-on-playgama/
+- Notes: Revenue share, not a prize pool (null). Confirm current percentages in the developer terms you accept; official portal URL not captured verbatim in sources, entryUrl null.
+
+### TapTap Mini-Game Ad Monetization (IAA)
+
+- Platform: TapTap · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Mini-games on TapTap (mainland China). H5/UrhoX and PC currently support rewarded video ads; mobile engines support more formats. Developer verification, financial-entity setup, and ad review apply.
+- How to join: Complete developer verification, enable ads in Developer Center (game > store > mini-game ads), integrate the ad SDK/API, pass ad review.
+- Entry: https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/
+- Sources: https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/ · https://developer.taptap.cn/minigameapidoc/tap-operation/operation-standards/minigame-ad-policy/
+- Notes: Official docs describe zero platform revenue cut for ad monetization; actual income depends on ad network eCPM/fill. Settlement details (monthly update, CNY 100 minimum withdrawal) per docs summary; confirm in backend.
+
+### TikTok Creator Rewards Program
+
+- Platform: TikTok · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: 18+ (19 in South Korea), eligible country, personal account in good standing, at least 10,000 followers, at least 100,000 video views in the last 30 days, original videos of at least 1 minute.
+- How to join: Apply in the TikTok app via Profile > Menu > TikTok Studio > Creator Rewards Program.
+- Entry: https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program
+- Sources: https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program · https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-br/en
+- Notes: Ongoing program; no prize pool or deadline published (null). Eligible countries are limited.
+
+### Toutiao Creator Plan & Video Creation Incentive
+
+- Platform: Toutiao (今日头条) · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Reported: article/micro-post/video creation revenue can be applied for with 0 followers subject to account type, real-name verification and credit-score rules; video revenue counts horizontal videos. Confirm in the creator help center.
+- How to join: Apply through the Toutiao app creator center / creator rights pages; join themed creation activities from their official activity entries when running.
+- Entry: https://baike.toutiao.com/detail/242/255/0
+- Sources: https://noobclaw.com/cn/blog/toutiao-matrix-monetization-models-2026/ · https://www.woshizmt.cn/category/toutiao/3445.html
+- Notes: Themed activity prize pools change per campaign and were not verified from an official page, so prizePool is null. Secondary sources checked Dec 2026.
+
+### Wavedash Creator Fund
+
+- Platform: Wavedash · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Browser games published on Wavedash, enrolled per game (opt in from the Monetization tab). Share is proportional to eligible playtime of the live published version; own-team playtime excluded.
+- How to join: Publish a game, opt in to the Creator Fund per game; earnings credit monthly and pay out via Stripe Connect with the USD 20 minimum.
+- Entry: https://docs.wavedash.com/publishing/creator-fund
+- Sources: https://docs.wavedash.com/publishing/creator-fund · https://wavedash.com/newsroom/creator-fund
+- Notes: Monthly pool size is not published in the docs found, so prizePool is null. No deadline (ongoing monthly pool).
+
+### X Original Content Rewards
+
+- Platform: X · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Reported requirements: 18+, eligible country, active Premium-tier subscription, at least 500 verified followers, and at least 500,000 Home Timeline impressions from verified users in the last 90 days (replies excluded); original content.
+- How to join: Apply through X's monetization settings once thresholds are met; confirm current rules on X's Help Center (official URL not captured in sources, entryUrl null).
+- Sources: https://tallyterms.com/blog/x-creator-revenue-sharing-requirements · https://supabird.io/articles/x-monetization-impression-follower-requirements
+- Notes: Replaced Creator Revenue Sharing in Sep 2026 per secondary sources checked Nov 2026. No published prize pool or deadline (null).
+
+### YouTube Partner Program
+
+- Platform: YouTube · Type: revenue-share · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: 1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified Shorts views in the last 90 days; live in an eligible country/region; no active Community Guidelines strikes; follow channel monetization policies.
+- How to join: Apply in YouTube Studio once thresholds are met; channel is reviewed (typically about 1 month per official help page).
+- Entry: https://support.google.com/youtube/answer/72851?hl=en-IN
+- Sources: https://support.google.com/youtube/answer/72851?hl=en-IN
+- Notes: Ongoing revenue-share program, no prize pool or deadline (null). Country availability varies; check the official page.
+
+### X Creator Revenue Sharing (ended)
+
+- Platform: X · Type: revenue-share · Status: ended · Deadline: 2026-09-07 · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Historical: Premium subscription, 500 verified followers, 5 million organic impressions in 3 months (per secondary summaries of the retired rules).
+- How to join: Closed: new enrolments stopped 2026-08-07 and the program sunset 2026-09-07; replaced by Original Content Rewards.
+- Sources: https://tallyterms.com/blog/x-creator-revenue-sharing-requirements · https://flottra.com/blog/x-creator-revenue-sharing-requirements
+- Notes: Kept for history so creators do not plan around retired thresholds quoted by old guides.
+
+### 2026 Baidu Creator Contest
+
+- Platform: Baidu / Baijiahao · Type: contest · Status: ended · Deadline: none published / ongoing · Last verified: 2026-12-17
+- Prize pool / share: CNY 300,000 cash prize pool; single award up to CNY 50,000
+- Eligibility: Creators entering AIGC and other tracks of the 2026 Baidu Creator Conference contest (reported).
+- How to join: Historical: contest ran with the April 2026 Baidu Creator Conference and winners were announced; no current entry.
+- Sources: https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html
+- Notes: Exact submission deadline not found in sources, so deadline is null; status ended based on winners being reported.
+<!-- programs-sections:end -->
+
+## Tools
+
+```bash
+npm test                          # dataset + tool tests
+node tools/validate.mjs           # schema-style validation + consistency warnings
+node tools/render.mjs --write     # regenerate the tables above from data/programs.json
+node tools/expiring.mjs 30        # programs expiring within 30 days (daily maintenance)
+```
+
+The dataset format is described by [`data/schema.json`](data/schema.json). Other tools are welcome to depend on `data/programs.json` directly.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: bring a source link for every field you add or change, never guess a prize pool or deadline, and run `npm test` plus `node tools/render.mjs --write` before opening a PR.
+
+## Disclaimer
+
+Programs change their rules without notice. This directory is a starting point for research, not financial advice and not a guarantee of eligibility or payment. Always confirm current rules on the official program page before investing time or money.
+
+## License
+
+MIT

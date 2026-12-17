@@ -1,0 +1,16 @@
+name: Correction / status change
+description: Fix wrong data or report a program ended/changed
+labels: [correction]
+body:
+  - type: input
+    id: program
+    attributes: { label: Program id or name }
+    validations: { required: true }
+  - type: textarea
+    id: change
+    attributes: { label: What is wrong or what changed }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes: { label: Source URL proving the correction }
+    validations: { required: true }

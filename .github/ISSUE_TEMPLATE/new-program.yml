@@ -1,0 +1,23 @@
+name: New program
+description: Suggest a creator incentive program to add
+labels: [new-program]
+body:
+  - type: input
+    id: name
+    attributes: { label: Program name, placeholder: "e.g. Example Creator Fund" }
+    validations: { required: true }
+  - type: input
+    id: platform
+    attributes: { label: Platform }
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Source URL (official page preferred)
+      description: Required. Prize pool / deadline / eligibility must be verifiable from a source.
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: What is known
+      description: Prize pool, deadline, eligibility, how to join. Write "unknown" for anything not in the source; do not guess.

@@ -1,0 +1,221 @@
+# 创作者激励计划汇总（Awesome Creator Incentives）
+
+一个结构化、带来源的创作者激励计划目录：创作活动/大赛、分成计划、赏金、资助计划、平台激励，覆盖视频、小说、游戏、开源等领域。
+
+English: [README.md](README.md)
+
+## 为什么做这个
+
+创作者能拿的钱散落在各处：这里一个大赛、那里一个分成门槛、别处一个赏金榜。规则经常改，旧攻略还在引用已废止的门槛，奖金池宣布完就没了持久记录。这个仓库维护一份机器可读的数据集（[`data/programs.json`](data/programs.json)），每条都带来源链接和最后核实日期，并附带零依赖小工具做校验、生成下表、列出即将截止的计划。
+
+## 本目录的规矩
+
+- **不编数字。** 奖金池、截止日期、官方入口在来源里查不到就填 `null`，并在备注里说明。
+- **每条都有来源。** 优先官方页面；二手报道会在备注里标明。
+- **已结束的保留。** 标 `ended`，防止有人按已废止的规则做计划。
+- **日期会复核。** `lastVerified` 是最近一次核对来源的日期，不是计划上线日期。
+
+## 计划列表
+
+<!-- programs-table:start -->
+| 计划 | 平台 | 类型 | 状态 | 截止 | 奖金池/分成 | 来源 |
+|---|---|---|---|---|---|---|
+| [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
+| 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
+| [Petit Planet 创作者激励计划（S1 季节创作活动）](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
+| [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
+| [CrazyGames 开发者分成](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
+| [make.fun 编程赏金](https://make.fun/how-it-works) | make.fun | bounty | active | — | — | [1](https://make.fun/how-it-works) [2](https://make.fun/about) |
+| [OpenAI Codex for Open Source（开源维护者计划）](https://openai.com/form/codex-for-oss/) | OpenAI | grant | active | — | Codex Open Source Fund of USD 1 million for API credits; selected maintainers may also receive 6 months of ChatGPT Pro with Codex and conditional Codex Security access | [1](https://openai.com/form/codex-for-oss/) [2](https://learn.chatgpt.com/community/codex-for-oss) [3](https://learn.chatgpt.com/docs/codex-for-oss-terms) |
+| Playgama 开发者分成 | Playgama | revenue-share | active | — | — | [1](https://playgama.com/blog/business-faqs/what-revenue-share-do-html5-game-portals/) [2](https://publishers.bitbite.games/guides/publish-on-playgama/) |
+| [TapTap 小游戏广告变现（激励视频等）](https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/) | TapTap | revenue-share | active | — | — | [1](https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/) [2](https://developer.taptap.cn/minigameapidoc/tap-operation/operation-standards/minigame-ad-policy/) |
+| [TikTok 创作者奖励计划](https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program) | TikTok | revenue-share | active | — | — | [1](https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program) [2](https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-br/en) |
+| [今日头条创作者计划与视频创作激励](https://baike.toutiao.com/detail/242/255/0) | Toutiao (今日头条) | revenue-share | active | — | — | [1](https://noobclaw.com/cn/blog/toutiao-matrix-monetization-models-2026/) [2](https://www.woshizmt.cn/category/toutiao/3445.html) |
+| [Wavedash Creator Fund（按游玩时长分成的月度基金）](https://docs.wavedash.com/publishing/creator-fund) | Wavedash | revenue-share | active | — | — | [1](https://docs.wavedash.com/publishing/creator-fund) [2](https://wavedash.com/newsroom/creator-fund) |
+| X 原创内容奖励计划 | X | revenue-share | active | — | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://supabird.io/articles/x-monetization-impression-follower-requirements) |
+| [YouTube 合作伙伴计划](https://support.google.com/youtube/answer/72851?hl=en-IN) | YouTube | revenue-share | active | — | — | [1](https://support.google.com/youtube/answer/72851?hl=en-IN) |
+| X 创作者分成（已结束） | X | revenue-share | ended | 2026-09-07 | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://flottra.com/blog/x-creator-revenue-sharing-requirements) |
+| 2026 百度创作者大赛 | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
+<!-- programs-table:end -->
+
+## 详情
+
+<!-- programs-sections:start -->
+### 番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）
+
+- 平台：Fanqie Novel · 类型：incentive · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Signed, exclusive, first-published original long-form web novels on Fanqie. Attendance award tiers depend on monthly valid update volume and listening/reading revenue share thresholds; see official rules.
+- 参与方式：No separate application for the 2026 benefits edition: qualifying signed works are paid automatically with monthly royalties, per the official announcement.
+- 官方入口：https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37
+- 来源：https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37 · https://www.liezhe.com/fanqie-xiaoshuo/
+- 备注：Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null.
+
+### 百度 AI 互动剧创作大赛
+
+- 平台：Baidu / Baijiahao · 类型：contest · 状态：active · 截止：2027-01-23 · 最后核实：2026-12-17
+- 奖金池/分成：Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found
+- 资格门槛：Open to creators in three tracks: script writing, finished-work creation, and IP co-creation. Campus and social tracks reported.
+- 参与方式：Register and submit during the entry window (reported 2026-10-23 to 2027-01-23); submissions reviewed on a rolling basis.
+- 来源：https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html
+- 备注：Only secondary reporting found; official entry URL unknown (null). Verify dates and prizes on Baijiahao's official channels before investing production time.
+
+### Petit Planet 创作者激励计划（S1 季节创作活动）
+
+- 平台：HoYoverse / Petit Planet · 类型：incentive · 状态：active · 截止：2027-01-31 · 最后核实：2026-12-17
+- 奖金池/分成：USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards
+- 资格门槛：Original Petit Planet content; cash-pool entry bars reported as 3,000+ valid views (long-form video), 8,000+ valid views (short-form video), or 100+ valid likes (image post). Check the official rules for region/age limits.
+- 参与方式：Publish eligible content on the listed platforms, then submit the link through the official event/incentive form before the deadline.
+- 官方入口：https://planet.hoyoverse.com/m/en-us/news/167638
+- 来源：https://planet.hoyoverse.com/m/en-us/news/167638 · https://petitplanethq.com/seasonal-creation-event/
+- 备注：Submission period 2026-12-04 to 2027-01-31 (23:59 UTC+8 per secondary guides). Prize pool split details come from secondary summaries of the official announcement; confirm on the official page before relying on amounts.
+
+### 哔哩哔哩创作激励计划
+
+- 平台：bilibili · 类型：incentive · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Personal creators (not enterprise/blue-V or memorial accounts, not banned). Reported current video-incentive bar: rights level >= 3 and credit score >= 80; older rules referenced creativity/influence score 55. Confirm on the in-account incentive page.
+- 参与方式：Apply in Creator Center > Creation Incentive; review reported as 3 working days.
+- 官方入口：https://www.bilibili.com/opus/1198858284376784900
+- 来源：https://www.bilibili.com/opus/1198858284376784900 · https://www.bilibili.com/opus/77399369418311052
+- 备注：Ongoing program; payout formula and any pool are not published as a single figure, so prizePool and deadline are null.
+
+### CrazyGames 开发者分成
+
+- 平台：CrazyGames · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Games reaching Full Launch with the CrazyGames SDK integrated and ads only through the SDK. Compensation is calculated monthly from traffic and ad performance; no fixed percentage is published in the main developer docs. Optional 2-month web exclusivity adds 50% compensation.
+- 参与方式：Submit through the CrazyGames developer portal, pass QA/Basic Launch, then Full Launch with SDK ads.
+- 官方入口：https://developer.crazygames.com
+- 来源：https://manalens.dev/stores/crazygames · https://files.crazygames.com/documents/developer_terms_20230414.pdf
+- 备注：Monthly payouts once balance reaches EUR 100 per secondary summaries of official docs. Percentage unpublished, prizePool null.
+
+### make.fun 编程赏金
+
+- 平台：make.fun · 类型：bounty · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Per-bounty rules. Many bounties are free to enter; some charge an entry fee that joins the reward escrow. Entries are a public repository at one commit plus AI session transcripts.
+- 参与方式：Pick an open bounty, build with a coding agent, submit the public repo and transcripts before that bounty's deadline; top-ranked entrants claim USDC on Solana to their own wallet.
+- 官方入口：https://make.fun/how-it-works
+- 来源：https://make.fun/how-it-works · https://make.fun/about
+- 备注：Each bounty has its own reward and deadline, so prizePool and deadline are null at program level. Official pages state most entrants win nothing; treat as a contest, not income.
+
+### OpenAI Codex for Open Source（开源维护者计划）
+
+- 平台：OpenAI · 类型：grant · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：Codex Open Source Fund of USD 1 million for API credits; selected maintainers may also receive 6 months of ChatGPT Pro with Codex and conditional Codex Security access
+- 资格门槛：Primary or core maintainers of active, widely used public open-source projects. OpenAI reviews repository usage, ecosystem importance, evidence of active maintenance, and maintainer role/permissions. No public star threshold is stated on the official pages.
+- 参与方式：Apply through the official form with a ChatGPT account email, public GitHub username and repository URL, maintainer role, and OpenAI Organization ID. Reviewed on a rolling basis.
+- 官方入口：https://openai.com/form/codex-for-oss/
+- 来源：https://openai.com/form/codex-for-oss/ · https://learn.chatgpt.com/community/codex-for-oss · https://learn.chatgpt.com/docs/codex-for-oss-terms
+- 备注：No fixed deadline published (rolling review), so deadline is null. Benefits are discretionary per program terms; submission does not guarantee selection.
+
+### Playgama 开发者分成
+
+- 平台：Playgama · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：HTML5 games submitted through Playgama's developer portal with the Bridge SDK; review and qualification apply. Reported shares: 50% of net revenue on playgama.com/partner iframe network; tiered 70%/80%/90% on third-party partner distribution; USD 100 withdrawal threshold.
+- 参与方式：Register as a developer, integrate Bridge, submit the game build for review/qualification.
+- 来源：https://playgama.com/blog/business-faqs/what-revenue-share-do-html5-game-portals/ · https://publishers.bitbite.games/guides/publish-on-playgama/
+- 备注：Revenue share, not a prize pool (null). Confirm current percentages in the developer terms you accept; official portal URL not captured verbatim in sources, entryUrl null.
+
+### TapTap 小游戏广告变现（激励视频等）
+
+- 平台：TapTap · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Mini-games on TapTap (mainland China). H5/UrhoX and PC currently support rewarded video ads; mobile engines support more formats. Developer verification, financial-entity setup, and ad review apply.
+- 参与方式：Complete developer verification, enable ads in Developer Center (game > store > mini-game ads), integrate the ad SDK/API, pass ad review.
+- 官方入口：https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/
+- 来源：https://developer.taptap.cn/minigameapidoc/quick-start/mcp-guide/ad-integration-guide/ · https://developer.taptap.cn/minigameapidoc/tap-operation/operation-standards/minigame-ad-policy/
+- 备注：Official docs describe zero platform revenue cut for ad monetization; actual income depends on ad network eCPM/fill. Settlement details (monthly update, CNY 100 minimum withdrawal) per docs summary; confirm in backend.
+
+### TikTok 创作者奖励计划
+
+- 平台：TikTok · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：18+ (19 in South Korea), eligible country, personal account in good standing, at least 10,000 followers, at least 100,000 video views in the last 30 days, original videos of at least 1 minute.
+- 参与方式：Apply in the TikTok app via Profile > Menu > TikTok Studio > Creator Rewards Program.
+- 官方入口：https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program
+- 来源：https://support.tiktok.com/en/using-tiktok/creator-tools/creator-rewards-program · https://www.tiktok.com/legal/page/global/tiktok-creator-rewards-program-br/en
+- 备注：Ongoing program; no prize pool or deadline published (null). Eligible countries are limited.
+
+### 今日头条创作者计划与视频创作激励
+
+- 平台：Toutiao (今日头条) · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Reported: article/micro-post/video creation revenue can be applied for with 0 followers subject to account type, real-name verification and credit-score rules; video revenue counts horizontal videos. Confirm in the creator help center.
+- 参与方式：Apply through the Toutiao app creator center / creator rights pages; join themed creation activities from their official activity entries when running.
+- 官方入口：https://baike.toutiao.com/detail/242/255/0
+- 来源：https://noobclaw.com/cn/blog/toutiao-matrix-monetization-models-2026/ · https://www.woshizmt.cn/category/toutiao/3445.html
+- 备注：Themed activity prize pools change per campaign and were not verified from an official page, so prizePool is null. Secondary sources checked Dec 2026.
+
+### Wavedash Creator Fund（按游玩时长分成的月度基金）
+
+- 平台：Wavedash · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Browser games published on Wavedash, enrolled per game (opt in from the Monetization tab). Share is proportional to eligible playtime of the live published version; own-team playtime excluded.
+- 参与方式：Publish a game, opt in to the Creator Fund per game; earnings credit monthly and pay out via Stripe Connect with the USD 20 minimum.
+- 官方入口：https://docs.wavedash.com/publishing/creator-fund
+- 来源：https://docs.wavedash.com/publishing/creator-fund · https://wavedash.com/newsroom/creator-fund
+- 备注：Monthly pool size is not published in the docs found, so prizePool is null. No deadline (ongoing monthly pool).
+
+### X 原创内容奖励计划
+
+- 平台：X · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Reported requirements: 18+, eligible country, active Premium-tier subscription, at least 500 verified followers, and at least 500,000 Home Timeline impressions from verified users in the last 90 days (replies excluded); original content.
+- 参与方式：Apply through X's monetization settings once thresholds are met; confirm current rules on X's Help Center (official URL not captured in sources, entryUrl null).
+- 来源：https://tallyterms.com/blog/x-creator-revenue-sharing-requirements · https://supabird.io/articles/x-monetization-impression-follower-requirements
+- 备注：Replaced Creator Revenue Sharing in Sep 2026 per secondary sources checked Nov 2026. No published prize pool or deadline (null).
+
+### YouTube 合作伙伴计划
+
+- 平台：YouTube · 类型：revenue-share · 状态：active · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：1,000 subscribers plus either 4,000 qualified watch hours in the last 12 months or 10 million qualified Shorts views in the last 90 days; live in an eligible country/region; no active Community Guidelines strikes; follow channel monetization policies.
+- 参与方式：Apply in YouTube Studio once thresholds are met; channel is reviewed (typically about 1 month per official help page).
+- 官方入口：https://support.google.com/youtube/answer/72851?hl=en-IN
+- 来源：https://support.google.com/youtube/answer/72851?hl=en-IN
+- 备注：Ongoing revenue-share program, no prize pool or deadline (null). Country availability varies; check the official page.
+
+### X 创作者分成（已结束）
+
+- 平台：X · 类型：revenue-share · 状态：ended · 截止：2026-09-07 · 最后核实：2026-12-17
+- 奖金池/分成：未公布（null）
+- 资格门槛：Historical: Premium subscription, 500 verified followers, 5 million organic impressions in 3 months (per secondary summaries of the retired rules).
+- 参与方式：Closed: new enrolments stopped 2026-08-07 and the program sunset 2026-09-07; replaced by Original Content Rewards.
+- 来源：https://tallyterms.com/blog/x-creator-revenue-sharing-requirements · https://flottra.com/blog/x-creator-revenue-sharing-requirements
+- 备注：Kept for history so creators do not plan around retired thresholds quoted by old guides.
+
+### 2026 百度创作者大赛
+
+- 平台：Baidu / Baijiahao · 类型：contest · 状态：ended · 截止：未公布/长期 · 最后核实：2026-12-17
+- 奖金池/分成：CNY 300,000 cash prize pool; single award up to CNY 50,000
+- 资格门槛：Creators entering AIGC and other tracks of the 2026 Baidu Creator Conference contest (reported).
+- 参与方式：Historical: contest ran with the April 2026 Baidu Creator Conference and winners were announced; no current entry.
+- 来源：https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html
+- 备注：Exact submission deadline not found in sources, so deadline is null; status ended based on winners being reported.
+<!-- programs-sections:end -->
+
+## 工具
+
+```bash
+npm test                          # 数据集与工具测试
+node tools/validate.mjs           # 格式校验 + 状态/截止一致性警告
+node tools/render.mjs --write     # 从 data/programs.json 重新生成上面的表格
+node tools/expiring.mjs 30        # 列出 30 天内截止的计划（每日维护用）
+```
+
+数据格式见 [`data/schema.json`](data/schema.json)，其他工具可以直接依赖 `data/programs.json`。
+
+## 如何投稿
+
+见 [CONTRIBUTING.md](CONTRIBUTING.md)。简版：新增或修改的每个字段都要附来源链接，奖金池和截止日期绝不猜测，提 PR 前跑 `npm test` 和 `node tools/render.mjs --write`。
+
+## 免责声明
+
+各平台规则随时会变。本目录只是调研起点，不是财务建议，也不保证资格或收益。投入时间或金钱前，务必在官方计划页面确认现行规则。
+
+## License
+
+MIT
