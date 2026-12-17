@@ -20,8 +20,10 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 <!-- programs-table:start -->
 | Program | Platform | Type | Status | Deadline | Prize pool / share | Sources |
 |---|---|---|---|---|---|---|
-| [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
+| [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
+| Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
+| Genshin Impact Miliastra Wonderland Creator Incentive (Version 7.3) | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
 | [Petit Planet Creator Incentive Program (Seasonal Creation Event S1)](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
 | [bilibili Creation Incentive Program](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames Developer Revenue Share](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
@@ -47,9 +49,18 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Prize pool / share: not published (null)
 - Eligibility: Signed, exclusive, first-published original long-form web novels on Fanqie. Attendance award tiers depend on monthly valid update volume and listening/reading revenue share thresholds; see official rules.
 - How to join: No separate application for the 2026 benefits edition: qualifying signed works are paid automatically with monthly royalties, per the official announcement.
-- Entry: https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37
+- Entry: https://fanqienovel.com/writer/zone/article/7681617764179509273
 - Sources: https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37 · https://www.liezhe.com/fanqie-xiaoshuo/
 - Notes: Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null.
+
+### Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2
+
+- Platform: Fanqie Novel (番茄小说) · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-17
+- Prize pool / share: Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page
+- Eligibility: Reported: expand an official theme-library short-drama premise into a long-form novel; registration requires at least 20,000 characters of valid body text. Participating works reportedly do not also receive attendance or other writer benefits.
+- How to join: Pick a theme from the official theme library in the Fanqie writer zone and register the work during phase 2 (reported 2026-12-02 to 2026-12-31 24:00).
+- Sources: https://fanqienovel.com/writer/zone/article/7707236305431707710 · https://www.feelfish.com/en/resources/news/2026-12-05
+- Notes: Official phase-1 page notes phase 2 is live; phase-2 entry URL unknown (null) and prize details come from secondary reporting. Verify amounts and the 48-hour signing condition on the official writer-zone page before relying on them.
 
 ### Baidu AI Interactive Drama Creation Contest
 
@@ -59,6 +70,15 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - How to join: Register and submit during the entry window (reported 2026-10-23 to 2027-01-23); submissions reviewed on a rolling basis.
 - Sources: https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html
 - Notes: Only secondary reporting found; official entry URL unknown (null). Verify dates and prizes on Baijiahao's official channels before investing production time.
+
+### Genshin Impact Miliastra Wonderland Creator Incentive (Version 7.3)
+
+- Platform: HoYoverse / Genshin Impact · Type: incentive · Status: active · Deadline: 2027-01-26 · Last verified: 2026-12-17
+- Prize pool / share: not published (null)
+- Eligibility: Reported: Miliastra Wonderland Craftsperson level 2 or above with Earnings enabled in the Creator Center. Confirm region/age limits in the official terms.
+- How to join: Create eligible Miliastra Wonderland stages/content during the window (reported 2026-12-16 11:00 to 2027-01-26 23:59 UTC+8) and claim Creation Ticket No.1 rewards in the Creator Center; a parallel Creator Contest 'Moments to Treasure' reportedly closes submissions 2027-01-18.
+- Sources: https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329 · https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/ · https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71
+- Notes: Official announcement detail URL unknown (null); dates/eligibility from secondary summaries, ticket cash-out rate and total pool not stated in sources found, so prizePool is null. Verify in the in-game Creator Center before investing production time.
 
 ### Petit Planet Creator Incentive Program (Seasonal Creation Event S1)
 
