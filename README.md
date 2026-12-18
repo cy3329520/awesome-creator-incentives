@@ -20,8 +20,10 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 <!-- programs-table:start -->
 | Program | Platform | Type | Status | Deadline | Prize pool / share | Sources |
 |---|---|---|---|---|---|---|
+| [Fish Audio Christmas Holiday Host 2026](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | active | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
+| [FlovaAI x HappyWan x Alibaba Cloud AI Video Contest](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
 | Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | Genshin Impact Miliastra Wonderland Creator Incentive (Version 7.3) | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
 | [Petit Planet Creator Incentive Program (Seasonal Creation Event S1)](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
@@ -43,6 +45,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 ## Details
 
 <!-- programs-sections:start -->
+### Fish Audio Christmas Holiday Host 2026
+
+- Platform: Fish Audio · Type: contest · Status: active · Deadline: 2026-12-21 · Last verified: 2026-12-18
+- Prize pool / share: USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person
+- Eligibility: 18+ with a Fish Audio account (free or paid); worldwide except where prohibited/sanctioned; one finished 15-30s Christmas/holiday video presented by an on-screen Fish Avatar host, made with Fish Audio creative tools
+- How to join: Share the entry on Fish Audio, publish on X or Instagram tagging @FishCreativeHQ / @fishcreative.hq with the share link, then post the social URL in the official Discord contest forum before 2026-12-21 12:00 ET; trial credits application closes 2026-12-19
+- Entry: https://fish.audio/contests/christmas-holiday-host/?tab=rules
+- Sources: https://fish.audio/contests/christmas-holiday-host/?tab=rules
+- Notes: No purchase necessary; paid plan does not improve chances. Best Influencer award goes to most-liked eligible post at deadline.
+
 ### Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)
 
 - Platform: Fanqie Novel · Type: incentive · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-17
@@ -61,6 +73,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - How to join: Pick a theme from the official theme library in the Fanqie writer zone and register the work during phase 2 (reported 2026-12-02 to 2026-12-31 24:00).
 - Sources: https://fanqienovel.com/writer/zone/article/7707236305431707710 · https://www.feelfish.com/en/resources/news/2026-12-05
 - Notes: Official phase-1 page notes phase 2 is live; phase-2 entry URL unknown (null) and prize details come from secondary reporting. Verify amounts and the 48-hour signing condition on the official writer-zone page before relying on them.
+
+### FlovaAI x HappyWan x Alibaba Cloud AI Video Contest
+
+- Platform: FlovaAI · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-18
+- Prize pool / share: USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each
+- Eligibility: Video at least 2 minutes, first published 2026-12-08 to 2026-12-31 23:59 PST on TikTok, Instagram Reels or X; all footage generated within Flova and at least 70% of runtime HappyWan via Flova Agent; FlovaAI x HappyWan logo watermark throughout, exact caption statement and #flovaai #happywan hashtags; keep video public at least 6 months
+- How to join: Publish the video, then submit via the official contest page by 2026-12-31 23:59 PST with platform username/link, 16:9 poster, Flova project link and account/contact email
+- Entry: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
+- Sources: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
+- Notes: Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page).
 
 ### Baidu AI Interactive Drama Creation Contest
 
