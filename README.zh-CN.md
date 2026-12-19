@@ -21,10 +21,13 @@ English: [README.md](README.md)
 | 计划 | 平台 | 类型 | 状态 | 截止 | 奖金池/分成 | 来源 |
 |---|---|---|---|---|---|---|
 | [Fish Audio 2026 圣诞主持人创作赛](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | active | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
+| [虎扑影视创作者招募计划](https://bbs.hupu.com/644158552.html) | Hupu | incentive | active | 2026-12-22 | CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable | [1](https://bbs.hupu.com/644158552.html) |
+| [BiFu AI 创意视频大赛第二季](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | active | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
 | [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | 番茄小说「万象新章」计划第二期 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
 | 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
+| [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | 原神 Miliastra Wonderland 灵感激励计划（7.3 版本） | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
 | [Petit Planet 创作者激励计划（S1 季节创作活动）](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
 | [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
@@ -54,6 +57,26 @@ English: [README.md](README.md)
 - 官方入口：https://fish.audio/contests/christmas-holiday-host/?tab=rules
 - 来源：https://fish.audio/contests/christmas-holiday-host/?tab=rules
 - 备注：No purchase necessary; paid plan does not improve chances. Best Influencer award goes to most-liked eligible post at deadline.
+
+### 虎扑影视创作者招募计划
+
+- 平台：Hupu · 类型：incentive · 状态：active · 截止：2026-12-22 · 最后核实：2026-12-19
+- 奖金池/分成：CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable
+- 资格门槛：Original film opinions/reviews/entertainment observation/list explainers; text posts 300+ characters with a viewpoint; reposts and rewrites excluded
+- 参与方式：Post in Hupu film/entertainment boards with the program hashtag or use the activity page one-click submission; runs 2026-11-23 to 2026-12-22
+- 官方入口：https://bbs.hupu.com/644158552.html
+- 来源：https://bbs.hupu.com/644158552.html
+- 备注：Official Hupu community post; page returns anti-bot 405 to scripted fetches, verified via search index 2026-12-19.
+
+### BiFu AI 创意视频大赛第二季
+
+- 平台：BiFu · 类型：contest · 状态：active · 截止：2026-12-26 · 最后核实：2026-12-19
+- 奖金池/分成：54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool
+- 资格门槛：Global AI creators, independent animators and film teams per official post; age/region fine print unknown
+- 参与方式：Submit 2026-12-10 to 2026-12-26 23:59 (UTC+8), theme 'BB Boy: The Luxe Life'; one entry competes in both pools
+- 官方入口：https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging
+- 来源：https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging · https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html
+- 备注：Run by a trading platform; prizes paid in USDT. Check regional compliance before entering.
 
 ### 番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）
 
@@ -92,6 +115,16 @@ English: [README.md](README.md)
 - 参与方式：Register and submit during the entry window (reported 2026-10-23 to 2027-01-23); submissions reviewed on a rolling basis.
 - 来源：https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html
 - 备注：Only secondary reporting found; official entry URL unknown (null). Verify dates and prizes on Baijiahao's official channels before investing production time.
+
+### 原神 7.3 版本攻略征集
+
+- 平台：HoYoverse / HoYoLAB · 类型：contest · 状态：active · 截止：2027-01-24 · 最后核实：2026-12-19
+- 奖金池/分成：Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes)
+- 资格门槛：unknown (official page body not captured; check contribution page)
+- 参与方式：Submit a strategy guide on HoYoLAB 2026-12-16 to 2027-01-24 23:59 (UTC+8)
+- 官方入口：https://www.hoyolab.com/contribution/450
+- 来源：https://www.hoyolab.com/contribution/450
+- 备注：Distinct from the Miliastra Wonderland creator incentive 7.3 already listed.
 
 ### 原神 Miliastra Wonderland 灵感激励计划（7.3 版本）
 
