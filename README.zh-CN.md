@@ -28,6 +28,7 @@ English: [README.md](README.md)
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
 | 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
+| [异环 V1.6 同人创作活动](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
 | 原神 Miliastra Wonderland 灵感激励计划（7.3 版本） | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
 | [Petit Planet 创作者激励计划（S1 季节创作活动）](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
 | [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
@@ -125,6 +126,16 @@ English: [README.md](README.md)
 - 官方入口：https://www.hoyolab.com/contribution/450
 - 来源：https://www.hoyolab.com/contribution/450
 - 备注：Distinct from the Miliastra Wonderland creator incentive 7.3 already listed.
+
+### 异环 V1.6 同人创作活动
+
+- 平台：Perfect World / NTE (异环) · 类型：contest · 状态：active · 截止：2027-01-24 · 最后核实：2026-12-20
+- 奖金池/分成：Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image)
+- 资格门槛：Fan works in three tracks (image/text, short video, long video) tagged #NTE #NTEFanart on TikTok/YouTube/X/Instagram; AI-generated content, plagiarism and reposts are explicitly prohibited by the official rules
+- 参与方式：Publish eligible work with the event hashtags on a listed platform, then submit the link via the official Google Form; submissions 2026-12-17 to 2027-01-24 23:59 (UTC+8)
+- 官方入口：https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html
+- 来源：https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html
+- 备注：Official Perfect World event page; per-tier prize breakdown is in images on the official page and not in extractable text, so only the stated maximum is recorded.
 
 ### 原神 Miliastra Wonderland 灵感激励计划（7.3 版本）
 
