@@ -26,6 +26,7 @@ English: [README.md](README.md)
 | [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | 番茄小说「万象新章」计划第二期 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
+| [The Sandbox 游戏开发大赛](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
 | 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [异环 V1.6 同人创作活动](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
@@ -107,6 +108,16 @@ English: [README.md](README.md)
 - 官方入口：https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - 来源：https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - 备注：Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page).
+
+### The Sandbox 游戏开发大赛
+
+- 平台：The Sandbox / itch.io · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-21
+- 奖金池/分成：USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown
+- 资格门槛：Games must be built and published with The Sandbox Studio; original work or approved partner IP
+- 参与方式：Build a game in The Sandbox Studio on the theme 'Steal a...' and submit via the itch.io jam page before 2027-01-04; external judging 2027-01-04 to 2027-01-18
+- 官方入口：https://itch.io/jam/thesandbox-steal-a-game-jam
+- 来源：https://itch.io/jam/thesandbox-steal-a-game-jam
+- 备注：Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown and winner announcement date not confirmed from page text, marked unknown.
 
 ### 百度 AI 互动剧创作大赛
 

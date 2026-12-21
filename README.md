@@ -26,6 +26,7 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI x HappyWan x Alibaba Cloud AI Video Contest](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
+| [The Sandbox 'Steal a...' Game Jam](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
 | Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [Genshin Impact Version 7.3 Strategy Guides Contest (HoYoLAB)](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [NTE V1.6 Fan Creation Event](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
@@ -107,6 +108,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - Sources: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - Notes: Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page).
+
+### The Sandbox 'Steal a...' Game Jam
+
+- Platform: The Sandbox / itch.io · Type: contest · Status: active · Deadline: 2027-01-04 · Last verified: 2026-12-21
+- Prize pool / share: USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown
+- Eligibility: Games must be built and published with The Sandbox Studio; original work or approved partner IP
+- How to join: Build a game in The Sandbox Studio on the theme 'Steal a...' and submit via the itch.io jam page before 2027-01-04; external judging 2027-01-04 to 2027-01-18
+- Entry: https://itch.io/jam/thesandbox-steal-a-game-jam
+- Sources: https://itch.io/jam/thesandbox-steal-a-game-jam
+- Notes: Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown and winner announcement date not confirmed from page text, marked unknown.
 
 ### Baidu AI Interactive Drama Creation Contest
 
