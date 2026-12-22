@@ -20,13 +20,14 @@ English: [README.md](README.md)
 <!-- programs-table:start -->
 | 计划 | 平台 | 类型 | 状态 | 截止 | 奖金池/分成 | 来源 |
 |---|---|---|---|---|---|---|
-| [Fish Audio 2026 圣诞主持人创作赛](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | active | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | [虎扑影视创作者招募计划](https://bbs.hupu.com/644158552.html) | Hupu | incentive | active | 2026-12-22 | CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable | [1](https://bbs.hupu.com/644158552.html) |
 | [BiFu AI 创意视频大赛第二季](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | active | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
+| 快手 AI 新星导演计划 | Kuaishou | incentive | active | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
 | [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | 番茄小说「万象新章」计划第二期 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
-| [The Sandbox 游戏开发大赛](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
+| [The Sandbox 游戏开发大赛](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
+| [PicLumen × HappyWan AI 视频大赛](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [异环 V1.6 同人创作活动](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
@@ -44,25 +45,16 @@ English: [README.md](README.md)
 | X 原创内容奖励计划 | X | revenue-share | active | — | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://supabird.io/articles/x-monetization-impression-follower-requirements) |
 | [YouTube 合作伙伴计划](https://support.google.com/youtube/answer/72851?hl=en-IN) | YouTube | revenue-share | active | — | — | [1](https://support.google.com/youtube/answer/72851?hl=en-IN) |
 | X 创作者分成（已结束） | X | revenue-share | ended | 2026-09-07 | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://flottra.com/blog/x-creator-revenue-sharing-requirements) |
+| [Fish Audio 2026 圣诞主持人创作赛](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | ended | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | 2026 百度创作者大赛 | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## 详情
 
 <!-- programs-sections:start -->
-### Fish Audio 2026 圣诞主持人创作赛
-
-- 平台：Fish Audio · 类型：contest · 状态：active · 截止：2026-12-21 · 最后核实：2026-12-18
-- 奖金池/分成：USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person
-- 资格门槛：18+ with a Fish Audio account (free or paid); worldwide except where prohibited/sanctioned; one finished 15-30s Christmas/holiday video presented by an on-screen Fish Avatar host, made with Fish Audio creative tools
-- 参与方式：Share the entry on Fish Audio, publish on X or Instagram tagging @FishCreativeHQ / @fishcreative.hq with the share link, then post the social URL in the official Discord contest forum before 2026-12-21 12:00 ET; trial credits application closes 2026-12-19
-- 官方入口：https://fish.audio/contests/christmas-holiday-host/?tab=rules
-- 来源：https://fish.audio/contests/christmas-holiday-host/?tab=rules
-- 备注：No purchase necessary; paid plan does not improve chances. Best Influencer award goes to most-liked eligible post at deadline.
-
 ### 虎扑影视创作者招募计划
 
-- 平台：Hupu · 类型：incentive · 状态：active · 截止：2026-12-22 · 最后核实：2026-12-19
+- 平台：Hupu · 类型：incentive · 状态：active · 截止：2026-12-22 · 最后核实：2026-12-22
 - 奖金池/分成：CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable
 - 资格门槛：Original film opinions/reviews/entertainment observation/list explainers; text posts 300+ characters with a viewpoint; reposts and rewrites excluded
 - 参与方式：Post in Hupu film/entertainment boards with the program hashtag or use the activity page one-click submission; runs 2026-11-23 to 2026-12-22
@@ -79,6 +71,15 @@ English: [README.md](README.md)
 - 官方入口：https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging
 - 来源：https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging · https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html
 - 备注：Run by a trading platform; prizes paid in USDT. Check regional compliance before entering.
+
+### 快手 AI 新星导演计划
+
+- 平台：Kuaishou · 类型：incentive · 状态：active · 截止：2026-12-27 · 最后核实：2026-12-22
+- 奖金池/分成：Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool)
+- 资格门槛：AI short-drama creators; submit a collection of at least 2 episodes, each at least 1 minute, via the AI National Creation Season phase 2 in the Kuaishou app (secondary reporting; official rules page not publicly linked)
+- 参与方式：In the Kuaishou app, search AI全民创作季 (AI National Creation Season) and submit before 2026-12-27; director-program signing is by selection, its own deadline is unknown
+- 来源：https://www.ithome.com/1/043/931.htm
+- 备注：Launched 2026-12-17 per IT Home reporting; official entry is in-app only, so entryUrl is null and figures are as reported, not confirmed on a public official rules page.
 
 ### 番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）
 
@@ -111,13 +112,23 @@ English: [README.md](README.md)
 
 ### The Sandbox 游戏开发大赛
 
-- 平台：The Sandbox / itch.io · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-21
-- 奖金池/分成：USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown
+- 平台：The Sandbox / itch.io · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-22
+- 奖金池/分成：USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion
 - 资格门槛：Games must be built and published with The Sandbox Studio; original work or approved partner IP
 - 参与方式：Build a game in The Sandbox Studio on the theme 'Steal a...' and submit via the itch.io jam page before 2027-01-04; external judging 2027-01-04 to 2027-01-18
 - 官方入口：https://itch.io/jam/thesandbox-steal-a-game-jam
 - 来源：https://itch.io/jam/thesandbox-steal-a-game-jam
-- 备注：Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown and winner announcement date not confirmed from page text, marked unknown.
+- 备注：Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown confirmed on the official page 2026-12-22; winner announcement date reports conflict, marked unknown.
+
+### PicLumen × HappyWan AI 视频大赛
+
+- 平台：PicLumen / HappyWan · 类型：contest · 状态：active · 截止：2027-01-14 · 最后核实：2026-12-22
+- 奖金池/分成：USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens
+- 资格门槛：18+, free to enter; HappyWan-generated material must be at least 70% of the entry (official contest page)
+- 参与方式：Create an AI video with PicLumen/HappyWan and submit via the official contest page before 2027-01-14 23:59 (UTC+8); contest runs from 2026-12-15
+- 官方入口：https://www.piclumen.com/piclumen-happywan-creator-challenge/
+- 来源：https://www.piclumen.com/piclumen-happywan-creator-challenge/
+- 备注：Official PicLumen contest page verified 2026-12-22.
 
 ### 百度 AI 互动剧创作大赛
 
@@ -283,6 +294,16 @@ English: [README.md](README.md)
 - 参与方式：Closed: new enrolments stopped 2026-08-07 and the program sunset 2026-09-07; replaced by Original Content Rewards.
 - 来源：https://tallyterms.com/blog/x-creator-revenue-sharing-requirements · https://flottra.com/blog/x-creator-revenue-sharing-requirements
 - 备注：Kept for history so creators do not plan around retired thresholds quoted by old guides.
+
+### Fish Audio 2026 圣诞主持人创作赛
+
+- 平台：Fish Audio · 类型：contest · 状态：ended · 截止：2026-12-21 · 最后核实：2026-12-22
+- 奖金池/分成：USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person
+- 资格门槛：18+ with a Fish Audio account (free or paid); worldwide except where prohibited/sanctioned; one finished 15-30s Christmas/holiday video presented by an on-screen Fish Avatar host, made with Fish Audio creative tools
+- 参与方式：Share the entry on Fish Audio, publish on X or Instagram tagging @FishCreativeHQ / @fishcreative.hq with the share link, then post the social URL in the official Discord contest forum before 2026-12-21 12:00 ET; trial credits application closes 2026-12-19
+- 官方入口：https://fish.audio/contests/christmas-holiday-host/?tab=rules
+- 来源：https://fish.audio/contests/christmas-holiday-host/?tab=rules
+- 备注：No purchase necessary; paid plan does not improve chances. Best Influencer award goes to most-liked eligible post at deadline.
 
 ### 2026 百度创作者大赛
 

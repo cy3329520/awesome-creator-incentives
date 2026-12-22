@@ -20,13 +20,14 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 <!-- programs-table:start -->
 | Program | Platform | Type | Status | Deadline | Prize pool / share | Sources |
 |---|---|---|---|---|---|---|
-| [Fish Audio Christmas Holiday Host 2026](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | active | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | [Hupu Film Creator Recruitment Program](https://bbs.hupu.com/644158552.html) | Hupu | incentive | active | 2026-12-22 | CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable | [1](https://bbs.hupu.com/644158552.html) |
 | [BiFu AI Creative Video Contest Season 2](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | active | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
+| Kuaishou AI New Star Director Program | Kuaishou | incentive | active | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
 | [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI x HappyWan x Alibaba Cloud AI Video Contest](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
-| [The Sandbox 'Steal a...' Game Jam](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
+| [The Sandbox 'Steal a...' Game Jam](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
+| [PicLumen x HappyWan AI Video Contest](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [Genshin Impact Version 7.3 Strategy Guides Contest (HoYoLAB)](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [NTE V1.6 Fan Creation Event](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
@@ -44,25 +45,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | X Original Content Rewards | X | revenue-share | active | — | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://supabird.io/articles/x-monetization-impression-follower-requirements) |
 | [YouTube Partner Program](https://support.google.com/youtube/answer/72851?hl=en-IN) | YouTube | revenue-share | active | — | — | [1](https://support.google.com/youtube/answer/72851?hl=en-IN) |
 | X Creator Revenue Sharing (ended) | X | revenue-share | ended | 2026-09-07 | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://flottra.com/blog/x-creator-revenue-sharing-requirements) |
+| [Fish Audio Christmas Holiday Host 2026](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | ended | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | 2026 Baidu Creator Contest | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## Details
 
 <!-- programs-sections:start -->
-### Fish Audio Christmas Holiday Host 2026
-
-- Platform: Fish Audio · Type: contest · Status: active · Deadline: 2026-12-21 · Last verified: 2026-12-18
-- Prize pool / share: USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person
-- Eligibility: 18+ with a Fish Audio account (free or paid); worldwide except where prohibited/sanctioned; one finished 15-30s Christmas/holiday video presented by an on-screen Fish Avatar host, made with Fish Audio creative tools
-- How to join: Share the entry on Fish Audio, publish on X or Instagram tagging @FishCreativeHQ / @fishcreative.hq with the share link, then post the social URL in the official Discord contest forum before 2026-12-21 12:00 ET; trial credits application closes 2026-12-19
-- Entry: https://fish.audio/contests/christmas-holiday-host/?tab=rules
-- Sources: https://fish.audio/contests/christmas-holiday-host/?tab=rules
-- Notes: No purchase necessary; paid plan does not improve chances. Best Influencer award goes to most-liked eligible post at deadline.
-
 ### Hupu Film Creator Recruitment Program
 
-- Platform: Hupu · Type: incentive · Status: active · Deadline: 2026-12-22 · Last verified: 2026-12-19
+- Platform: Hupu · Type: incentive · Status: active · Deadline: 2026-12-22 · Last verified: 2026-12-22
 - Prize pool / share: CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable
 - Eligibility: Original film opinions/reviews/entertainment observation/list explainers; text posts 300+ characters with a viewpoint; reposts and rewrites excluded
 - How to join: Post in Hupu film/entertainment boards with the program hashtag or use the activity page one-click submission; runs 2026-11-23 to 2026-12-22
@@ -79,6 +71,15 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging
 - Sources: https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging · https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html
 - Notes: Run by a trading platform; prizes paid in USDT. Check regional compliance before entering.
+
+### Kuaishou AI New Star Director Program
+
+- Platform: Kuaishou · Type: incentive · Status: active · Deadline: 2026-12-27 · Last verified: 2026-12-22
+- Prize pool / share: Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool)
+- Eligibility: AI short-drama creators; submit a collection of at least 2 episodes, each at least 1 minute, via the AI National Creation Season phase 2 in the Kuaishou app (secondary reporting; official rules page not publicly linked)
+- How to join: In the Kuaishou app, search AI全民创作季 (AI National Creation Season) and submit before 2026-12-27; director-program signing is by selection, its own deadline is unknown
+- Sources: https://www.ithome.com/1/043/931.htm
+- Notes: Launched 2026-12-17 per IT Home reporting; official entry is in-app only, so entryUrl is null and figures are as reported, not confirmed on a public official rules page.
 
 ### Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)
 
@@ -111,13 +112,23 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 
 ### The Sandbox 'Steal a...' Game Jam
 
-- Platform: The Sandbox / itch.io · Type: contest · Status: active · Deadline: 2027-01-04 · Last verified: 2026-12-21
-- Prize pool / share: USD 20,000 total: USD 10,000 cash prizes plus USD 10,000 partner rewards and game promotion; per-place breakdown unknown
+- Platform: The Sandbox / itch.io · Type: contest · Status: active · Deadline: 2027-01-04 · Last verified: 2026-12-22
+- Prize pool / share: USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion
 - Eligibility: Games must be built and published with The Sandbox Studio; original work or approved partner IP
 - How to join: Build a game in The Sandbox Studio on the theme 'Steal a...' and submit via the itch.io jam page before 2027-01-04; external judging 2027-01-04 to 2027-01-18
 - Entry: https://itch.io/jam/thesandbox-steal-a-game-jam
 - Sources: https://itch.io/jam/thesandbox-steal-a-game-jam
-- Notes: Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown and winner announcement date not confirmed from page text, marked unknown.
+- Notes: Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown confirmed on the official page 2026-12-22; winner announcement date reports conflict, marked unknown.
+
+### PicLumen x HappyWan AI Video Contest
+
+- Platform: PicLumen / HappyWan · Type: contest · Status: active · Deadline: 2027-01-14 · Last verified: 2026-12-22
+- Prize pool / share: USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens
+- Eligibility: 18+, free to enter; HappyWan-generated material must be at least 70% of the entry (official contest page)
+- How to join: Create an AI video with PicLumen/HappyWan and submit via the official contest page before 2027-01-14 23:59 (UTC+8); contest runs from 2026-12-15
+- Entry: https://www.piclumen.com/piclumen-happywan-creator-challenge/
+- Sources: https://www.piclumen.com/piclumen-happywan-creator-challenge/
+- Notes: Official PicLumen contest page verified 2026-12-22.
 
 ### Baidu AI Interactive Drama Creation Contest
 
@@ -283,6 +294,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - How to join: Closed: new enrolments stopped 2026-08-07 and the program sunset 2026-09-07; replaced by Original Content Rewards.
 - Sources: https://tallyterms.com/blog/x-creator-revenue-sharing-requirements · https://flottra.com/blog/x-creator-revenue-sharing-requirements
 - Notes: Kept for history so creators do not plan around retired thresholds quoted by old guides.
+
+### Fish Audio Christmas Holiday Host 2026
+
+- Platform: Fish Audio · Type: contest · Status: ended · Deadline: 2026-12-21 · Last verified: 2026-12-22
+- Prize pool / share: USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person
+- Eligibility: 18+ with a Fish Audio account (free or paid); worldwide except where prohibited/sanctioned; one finished 15-30s Christmas/holiday video presented by an on-screen Fish Avatar host, made with Fish Audio creative tools
+- How to join: Share the entry on Fish Audio, publish on X or Instagram tagging @FishCreativeHQ / @fishcreative.hq with the share link, then post the social URL in the official Discord contest forum before 2026-12-21 12:00 ET; trial credits application closes 2026-12-19
+- Entry: https://fish.audio/contests/christmas-holiday-host/?tab=rules
+- Sources: https://fish.audio/contests/christmas-holiday-host/?tab=rules
+- Notes: No purchase necessary; paid plan does not improve chances. Best Influencer award goes to most-liked eligible post at deadline.
 
 ### 2026 Baidu Creator Contest
 
