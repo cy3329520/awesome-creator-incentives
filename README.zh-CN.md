@@ -28,12 +28,15 @@ English: [README.md](README.md)
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
 | [The Sandbox 游戏开发大赛](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
 | [Focaccai AI 浏览器游戏 Jam 第 6 届](https://itch.io/jam/ai-jam-6) | Focaccai / itch.io | contest | active | 2027-01-04 | USD 500 in sponsor awards: Robutler Community Choice $100 to #1 overall; Xiolabs Publisher's Choice $100 x 3; IRT Multiplayer Award $100 to top online multiplayer game | [1](https://itch.io/jam/ai-jam-6) |
+| [EdenSpark 游戏 Jam 第 5 届 — Miracles](https://edenspark.io/en/gamejam) | EdenSpark (Gaijin) | contest | active | 2027-01-04 | USD 5,000 for this jam, part of a USD 250,000 monthly-jam program (official EdenSpark gamejam page); per-place split not published on page read | [1](https://edenspark.io/en/gamejam) |
 | [PicLumen × HappyWan AI 视频大赛](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
+| [AI Action 阿里云 AI 影像创作大赛](https://www.libtv.com/activity/83) | Alibaba Cloud / HappyWan (23 partner platforms) | contest | active | 2027-01-14 | CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page) | [1](https://www.libtv.com/activity/83) |
 | 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [异环 V1.6 同人创作活动](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
 | 原神 Miliastra Wonderland 灵感激励计划（7.3 版本） | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
 | [Petit Planet 创作者激励计划（S1 季节创作活动）](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
+| [Tripothon S1.5 游戏 Jam：Chapter Zero（Tripo AI）](https://studio.tripo3d.ai/event/gamejam-2027) | Tripo AI / itch.io | contest | active | 2027-01-31 | Up to USD 74,200 cash: Global Champion $10,000 / Runner-up $8,000 / Third $5,000; four tracks each $2,000/$1,800/$1,500; Outstanding Game $1,000 x up to 20; eight special awards $1,000-$2,000 (official itch.io jam page) | [1](https://itch.io/jam/tripo-game-jam-chapter-zero) |
 | [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames 开发者分成](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
 | [make.fun 编程赏金](https://make.fun/how-it-works) | make.fun | bounty | active | — | — | [1](https://make.fun/how-it-works) [2](https://make.fun/about) |
@@ -132,6 +135,16 @@ English: [README.md](README.md)
 - 来源：https://itch.io/jam/ai-jam-6
 - 备注：Official itch.io jam page checked 2026-12-23 (584 entries / 1,132 joined at check time); sixth edition of a recurring jam (jam 5 had 317 entries). Sponsor credit offers reported elsewhere are not on the official page and are not recorded here.
 
+### EdenSpark 游戏 Jam 第 5 届 — Miracles
+
+- 平台：EdenSpark (Gaijin) · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-24
+- 奖金池/分成：USD 5,000 for this jam, part of a USD 250,000 monthly-jam program (official EdenSpark gamejam page); per-place split not published on page read
+- 资格门槛：Solo developers and small teams; game must be created with EdenSpark during the jam, follow theme 'Miracles', and be published on EdenSpark and itch.io; must join official Discord or Telegram
+- 参与方式：Register on EdenSpark, join an official channel, accept contest rules and submit during the jam window (2026-12-01 to 2027-01-04)
+- 官方入口：https://edenspark.io/en/gamejam
+- 来源：https://edenspark.io/en/gamejam
+- 备注：Official EdenSpark gamejam page checked 2026-12-24; jam #5 listed Live with deadline 2027-01-04. Third-party assets allowed with rights.
+
 ### PicLumen × HappyWan AI 视频大赛
 
 - 平台：PicLumen / HappyWan · 类型：contest · 状态：active · 截止：2027-01-14 · 最后核实：2026-12-22
@@ -141,6 +154,16 @@ English: [README.md](README.md)
 - 官方入口：https://www.piclumen.com/piclumen-happywan-creator-challenge/
 - 来源：https://www.piclumen.com/piclumen-happywan-creator-challenge/
 - 备注：Official PicLumen contest page verified 2026-12-22.
+
+### AI Action 阿里云 AI 影像创作大赛
+
+- 平台：Alibaba Cloud / HappyWan (23 partner platforms) · 类型：contest · 状态：active · 截止：2027-01-14 · 最后核实：2026-12-24
+- 奖金池/分成：CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page)
+- 资格门槛：Global creators; works created after 2026-12-08; short-form 3-15 min with HappyWan >=75% of AIGC runtime, long-form 15+ min with HappyWan >=55%; one of five themes; 1080p+ MOV/MP4, AI labelling and creation statement required
+- 参与方式：Submit via any of the 23 partner platforms (LibTV page is one official channel): publish on social media with required hashtags, upload work and cover, backfill link and complete the entry form before 2027-01-14
+- 官方入口：https://www.libtv.com/activity/83
+- 来源：https://www.libtv.com/activity/83
+- 备注：Official LibTV activity page (co-host) checked 2026-12-24; judging 2027-01-15 to 01-21, results 2027-01-21. Do not submit the same work on multiple platforms.
 
 ### 百度 AI 互动剧创作大赛
 
@@ -189,6 +212,16 @@ English: [README.md](README.md)
 - 官方入口：https://planet.hoyoverse.com/m/en-us/news/167638
 - 来源：https://planet.hoyoverse.com/m/en-us/news/167638 · https://petitplanethq.com/seasonal-creation-event/
 - 备注：Submission period 2026-12-04 to 2027-01-31 (23:59 UTC+8 per secondary guides). Prize pool split details come from secondary summaries of the official announcement; confirm on the official page before relying on amounts.
+
+### Tripothon S1.5 游戏 Jam：Chapter Zero（Tripo AI）
+
+- 平台：Tripo AI / itch.io · 类型：contest · 状态：active · 截止：2027-01-31 · 最后核实：2026-12-24
+- 奖金池/分成：Up to USD 74,200 cash: Global Champion $10,000 / Runner-up $8,000 / Third $5,000; four tracks each $2,000/$1,800/$1,500; Outstanding Game $1,000 x up to 20; eight special awards $1,000-$2,000 (official itch.io jam page)
+- 资格门槛：Solo or teams of 2-5 worldwide; must actually use Tripo Studio or Tripo API with usage evidence; new game or entirely new standalone level, 3-5 minutes aimed (15 max), one primary track of Action/Puzzle/Casual/Story
+- 参与方式：Register and submit on the Tripo Studio event page (final version judged there); itch.io jam page is a supplemental channel for updates. Submission period 2027-01-01 to 2027-01-31 (UTC+8), awards announced 2027-03-15
+- 官方入口：https://studio.tripo3d.ai/event/gamejam-2027
+- 来源：https://itch.io/jam/tripo-game-jam-chapter-zero
+- 备注：Official itch.io jam page checked 2026-12-24. Playable HTML/Web ZIP recommended, or Windows/macOS build; devlog, gameplay video (max 100MB), 30-90s trailer and Tripo usage proof required.
 
 ### 哔哩哔哩创作激励计划
 
