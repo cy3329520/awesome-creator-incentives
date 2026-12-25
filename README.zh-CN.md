@@ -20,23 +20,28 @@ English: [README.md](README.md)
 <!-- programs-table:start -->
 | 计划 | 平台 | 类型 | 状态 | 截止 | 奖金池/分成 | 来源 |
 |---|---|---|---|---|---|---|
-| [Winter GenJam 2026 AI 游戏 Jam](https://itch.io/jam/wintergenjam2026) | hypolayer / itch.io | contest | active | 2026-12-24 | USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10 | [1](https://itch.io/jam/wintergenjam2026) |
 | [BiFu AI 创意视频大赛第二季](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | active | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
 | 快手 AI 新星导演计划 | Kuaishou | incentive | active | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
 | [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | 番茄小说「万象新章」计划第二期 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
+| [TapTap 制造创作者激励计划第二期](https://taptap.cn/moment/882690602838264477) | TapTap | incentive | active | 2027-01-03 | Per post: CNY 5 base (Xiaohongshu 1,000+ impressions / Douyin 1,000+ plays / Bilibili 500+ plays) plus CNY 0.3 per valid like/favorite; cap CNY 1,000 per post, CNY 5,000 per person per phase, pre-tax (official post) | [1](https://taptap.cn/moment/882690602838264477) |
 | [The Sandbox 游戏开发大赛](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
 | [Focaccai AI 浏览器游戏 Jam 第 6 届](https://itch.io/jam/ai-jam-6) | Focaccai / itch.io | contest | active | 2027-01-04 | USD 500 in sponsor awards: Robutler Community Choice $100 to #1 overall; Xiolabs Publisher's Choice $100 x 3; IRT Multiplayer Award $100 to top online multiplayer game | [1](https://itch.io/jam/ai-jam-6) |
 | [EdenSpark 游戏 Jam 第 5 届 — Miracles](https://edenspark.io/en/gamejam) | EdenSpark (Gaijin) | contest | active | 2027-01-04 | USD 5,000 for this jam, part of a USD 250,000 monthly-jam program (official EdenSpark gamejam page); per-place split not published on page read | [1](https://edenspark.io/en/gamejam) |
+| [Higgsfield Arena Zero 创作大赛](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) | Higgsfield | contest | active | 2027-01-06 | USD 50,000 cash to one Grand Prix winner plus a Road to Originals grant in credits; 3 Finalists and 12 Honorable Mentions share credits (official blog) | [1](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) |
+| [KA-Mas Jam（KAPLAY 冬季 Jam）](https://itch.io/jam/kamas-jam) | itch.io / KAPLAY | contest | active | 2027-01-10 | USD 300 cash (1st 70 / 2nd 45 / 3rd 35 / 4th 25 / 5th 15 / 6th 10 plus USD 100 multiplayer challenge) plus game/Aseprite/GemShell keys, paid via Open Collective (official jam page) | [1](https://itch.io/jam/kamas-jam) |
 | [PicLumen × HappyWan AI 视频大赛](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | [AI Action 阿里云 AI 影像创作大赛](https://www.libtv.com/activity/83) | Alibaba Cloud / HappyWan (23 partner platforms) | contest | active | 2027-01-14 | CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page) | [1](https://www.libtv.com/activity/83) |
+| [RunningHub 跨年投稿「年度好戏」](https://runninghub.cn/new-year-submission) | RunningHub | contest | active | 2027-01-21 | CNY 80,000: honor awards CNY 30,000 (best work 10k x1, narrative 5k x1, production 5k x1, excellence 1k x10) plus CNY 50,000 heat pool split among works with 500+ valid likes; stackable, pre-tax (official page) | [1](https://runninghub.cn/new-year-submission) |
 | 百度 AI 互动剧创作大赛 | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [异环 V1.6 同人创作活动](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
 | 原神 Miliastra Wonderland 灵感激励计划（7.3 版本） | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
 | [Petit Planet 创作者激励计划（S1 季节创作活动）](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
 | [Tripothon S1.5 游戏 Jam：Chapter Zero（Tripo AI）](https://studio.tripo3d.ai/event/gamejam-2027) | Tripo AI / itch.io | contest | active | 2027-01-31 | Up to USD 74,200 cash: Global Champion $10,000 / Runner-up $8,000 / Third $5,000; four tracks each $2,000/$1,800/$1,500; Outstanding Game $1,000 x up to 20; eight special awards $1,000-$2,000 (official itch.io jam page) | [1](https://itch.io/jam/tripo-game-jam-chapter-zero) |
+| [首届「飞兔兔杯」AI 短剧创作扶持计划](https://ss.feitoto.com) | China Youth Daily / Feitoto | contest | active | 2027-01-31 | CNY 1,000,000 cash: 35 unit-recommended works x CNY 25,000 plus 1 committee special recommendation CNY 125,000 (pre-tax), plus compute support and certificates | [1](https://ss.feitoto.com) [2](https://qmzhengji.com/2665.html) |
+| [第五届科幻星球大赛](https://sfpaward.com) | Sci-Fi Planet Award / 2027 China Sci-Fi Convention | contest | active | 2027-01-31 | CNY 6,650,000 total support funds: sci-fi technology CNY 3,000,000, literature CNY 2,000,000, IP (game/film/theme creation) CNY 1,650,000; single project up to CNY 1,000,000 (official site) | [1](https://sfpaward.com) [2](http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html) |
 | [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames 开发者分成](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
 | [make.fun 编程赏金](https://make.fun/how-it-works) | make.fun | bounty | active | — | — | [1](https://make.fun/how-it-works) [2](https://make.fun/about) |
@@ -51,22 +56,13 @@ English: [README.md](README.md)
 | X 创作者分成（已结束） | X | revenue-share | ended | 2026-09-07 | — | [1](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements) [2](https://flottra.com/blog/x-creator-revenue-sharing-requirements) |
 | [Fish Audio 2026 圣诞主持人创作赛](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | ended | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | [虎扑影视创作者招募计划](https://bbs.hupu.com/644158552.html) | Hupu | incentive | ended | 2026-12-22 | CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable | [1](https://bbs.hupu.com/644158552.html) |
+| [Winter GenJam 2026 AI 游戏 Jam](https://itch.io/jam/wintergenjam2026) | hypolayer / itch.io | contest | ended | 2026-12-24 | USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10 | [1](https://itch.io/jam/wintergenjam2026) |
 | 2026 百度创作者大赛 | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## 详情
 
 <!-- programs-sections:start -->
-### Winter GenJam 2026 AI 游戏 Jam
-
-- 平台：hypolayer / itch.io · 类型：contest · 状态：active · 截止：2026-12-24 · 最后核实：2026-12-23
-- 奖金池/分成：USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10
-- 资格门槛：Browser-hostable AI-enabled entries (games, scenes, sites, procgen art); prize eligibility requires commits made with pylon so the AI context is part of the entry; theme 'snowball'
-- 参与方式：Submit on the itch.io jam page before 2026-12-24 15:00 (jam page time); submissions opened 2026-12-19
-- 官方入口：https://itch.io/jam/wintergenjam2026
-- 来源：https://itch.io/jam/wintergenjam2026
-- 备注：Official itch.io jam page checked 2026-12-23 (31 submissions at check time). Prize pool is conditional on at least 10 valid submissions from 10 different people.
-
 ### BiFu AI 创意视频大赛第二季
 
 - 平台：BiFu · 类型：contest · 状态：active · 截止：2026-12-26 · 最后核实：2026-12-19
@@ -115,6 +111,16 @@ English: [README.md](README.md)
 - 来源：https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - 备注：Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page).
 
+### TapTap 制造创作者激励计划第二期
+
+- 平台：TapTap · 类型：incentive · 状态：active · 截止：2027-01-03 · 最后核实：2026-12-25
+- 奖金池/分成：Per post: CNY 5 base (Xiaohongshu 1,000+ impressions / Douyin 1,000+ plays / Bilibili 500+ plays) plus CNY 0.3 per valid like/favorite; cap CNY 1,000 per post, CNY 5,000 per person per phase, pre-tax (official post)
+- 资格门槛：All TapTap users; original game recommendation or TapTap Maker tutorial with real gameplay/dev footage; Alipay bound matching real-name; AI-use rule not stated (unknown)
+- 参与方式：Post on Xiaohongshu/Douyin/Bilibili with #TapTap制造创作者激励计划, then submit a data screenshot via the official activity page before Jan 3, 2027 23:59
+- 官方入口：https://taptap.cn/moment/882690602838264477
+- 来源：https://taptap.cn/moment/882690602838264477
+- 备注：Content window 2026-12-18 to 2027-01-03; posts must stay up 365 days.
+
 ### The Sandbox 游戏开发大赛
 
 - 平台：The Sandbox / itch.io · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-22
@@ -145,6 +151,26 @@ English: [README.md](README.md)
 - 来源：https://edenspark.io/en/gamejam
 - 备注：Official EdenSpark gamejam page checked 2026-12-24; jam #5 listed Live with deadline 2027-01-04. Third-party assets allowed with rights.
 
+### Higgsfield Arena Zero 创作大赛
+
+- 平台：Higgsfield · 类型：contest · 状态：active · 截止：2027-01-06 · 最后核实：2026-12-25
+- 奖金池/分成：USD 50,000 cash to one Grand Prix winner plus a Road to Originals grant in credits; 3 Finalists and 12 Honorable Mentions share credits (official blog)
+- 资格门槛：Worldwide, 18+, Higgsfield account (free plan OK); solo or team up to 4; US-sanctioned/prohibited countries excluded (list unknown), Higgsfield insiders excluded
+- 参与方式：Create a 5-15 min original episode in the Arena Zero world inside a Higgsfield Contest Project (all AI generation in-project during Dec 23-Jan 6), post the full episode on YouTube and Instagram, submit links by Jan 6, 2027 22:00 UTC; submissions open Dec 30
+- 官方入口：https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original
+- 来源：https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original
+- 备注：AI generation required and must happen inside the platform project; landscape 16:9/21:9 only, vertical not accepted; non-English works need English subtitles.
+
+### KA-Mas Jam（KAPLAY 冬季 Jam）
+
+- 平台：itch.io / KAPLAY · 类型：contest · 状态：active · 截止：2027-01-10 · 最后核实：2026-12-25
+- 奖金池/分成：USD 300 cash (1st 70 / 2nd 45 / 3rd 35 / 4th 25 / 5th 15 / 6th 10 plus USD 100 multiplayer challenge) plus game/Aseprite/GemShell keys, paid via Open Collective (official jam page)
+- 资格门槛：Any team size; game must be built with KAPLAY and apply the theme; AI-generated content (code or assets) not allowed; NSFW disallowed
+- 参与方式：Submit on the itch.io jam page before the deadline
+- 官方入口：https://itch.io/jam/kamas-jam
+- 来源：https://itch.io/jam/kamas-jam
+- 备注：AI-generated code/assets explicitly banned — listed for completeness, not an AI-creator route.
+
 ### PicLumen × HappyWan AI 视频大赛
 
 - 平台：PicLumen / HappyWan · 类型：contest · 状态：active · 截止：2027-01-14 · 最后核实：2026-12-22
@@ -164,6 +190,16 @@ English: [README.md](README.md)
 - 官方入口：https://www.libtv.com/activity/83
 - 来源：https://www.libtv.com/activity/83
 - 备注：Official LibTV activity page (co-host) checked 2026-12-24; judging 2027-01-15 to 01-21, results 2027-01-21. Do not submit the same work on multiple platforms.
+
+### RunningHub 跨年投稿「年度好戏」
+
+- 平台：RunningHub · 类型：contest · 状态：active · 截止：2027-01-21 · 最后核实：2026-12-25
+- 奖金池/分成：CNY 80,000: honor awards CNY 30,000 (best work 10k x1, narrative 5k x1, production 5k x1, excellence 1k x10) plus CNY 50,000 heat pool split among works with 500+ valid likes; stackable, pre-tax (official page)
+- 资格门槛：All creators; work must be made on RunningHub (Seedance 2.6 recommended, generation records kept), 30s+, 720p+, first published during the event; max 3 entries per person; age/region limits unknown
+- 参与方式：Create on RunningHub, publish on Douyin plus one of Xiaohongshu/Bilibili/Channels with #RunningHub #年度好戏热闹开场 and corner logo, fill the submission form linked on the official page
+- 官方入口：https://runninghub.cn/new-year-submission
+- 来源：https://runninghub.cn/new-year-submission
+- 备注：AI creation event, AI not banned. Collection 2026-12-21 to 2027-01-21 23:59; results late Jan 2027.
 
 ### 百度 AI 互动剧创作大赛
 
@@ -222,6 +258,26 @@ English: [README.md](README.md)
 - 官方入口：https://studio.tripo3d.ai/event/gamejam-2027
 - 来源：https://itch.io/jam/tripo-game-jam-chapter-zero
 - 备注：Official itch.io jam page checked 2026-12-24. Playable HTML/Web ZIP recommended, or Windows/macOS build; devlog, gameplay video (max 100MB), 30-90s trailer and Tripo usage proof required.
+
+### 首届「飞兔兔杯」AI 短剧创作扶持计划
+
+- 平台：China Youth Daily / Feitoto · 类型：contest · 状态：active · 截止：2027-01-31 · 最后核实：2026-12-25
+- 奖金池/分成：CNY 1,000,000 cash: 35 unit-recommended works x CNY 25,000 plus 1 committee special recommendation CNY 125,000 (pre-tax), plus compute support and certificates
+- 资格门槛：Student group and adult group; individuals age 45 or under (born on/after 1981-01-01), teams up to 6 with average age 45 or under; max 2 works; adult group about 60 min total, student about 20 min, episodes 1 min+, MP4 up to 500MB, Chinese subtitles required
+- 参与方式：Submit work, registration form, ID proof and platform creation proof at ss.feitoto.com or via the China Youth Daily app
+- 官方入口：https://ss.feitoto.com
+- 来源：https://ss.feitoto.com · https://qmzhengji.com/2665.html
+- 备注：AI short-drama program, AI not banned; six theme units including a Guangxi unit and a Vietnam track. Organizers: China Youth Daily, CYLC online film center, Guangxi Publishing Media Group.
+
+### 第五届科幻星球大赛
+
+- 平台：Sci-Fi Planet Award / 2027 China Sci-Fi Convention · 类型：contest · 状态：active · 截止：2027-01-31 · 最后核实：2026-12-25
+- 奖金池/分成：CNY 6,650,000 total support funds: sci-fi technology CNY 3,000,000, literature CNY 2,000,000, IP (game/film/theme creation) CNY 1,650,000; single project up to CNY 1,000,000 (official site)
+- 资格门槛：Global institutions, university teams and individuals; per-track requirements unknown; AI rule unknown (IP track mentions AIGC film conversion)
+- 参与方式：Register via the official site sfpaward.com or its WeChat official account before Jan 31, 2027
+- 官方入口：https://sfpaward.com
+- 来源：https://sfpaward.com · http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html
+- 备注：Registration 2026-12-18 to 2027-01-31 per official site.
 
 ### 哔哩哔哩创作激励计划
 
@@ -359,6 +415,16 @@ English: [README.md](README.md)
 - 官方入口：https://bbs.hupu.com/644158552.html
 - 来源：https://bbs.hupu.com/644158552.html
 - 备注：Official Hupu community post; page returns anti-bot 405 to scripted fetches, verified via search index 2026-12-19.
+
+### Winter GenJam 2026 AI 游戏 Jam
+
+- 平台：hypolayer / itch.io · 类型：contest · 状态：ended · 截止：2026-12-24 · 最后核实：2026-12-25
+- 奖金池/分成：USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10
+- 资格门槛：Browser-hostable AI-enabled entries (games, scenes, sites, procgen art); prize eligibility requires commits made with pylon so the AI context is part of the entry; theme 'snowball'
+- 参与方式：Submit on the itch.io jam page before 2026-12-24 15:00 (jam page time); submissions opened 2026-12-19
+- 官方入口：https://itch.io/jam/wintergenjam2026
+- 来源：https://itch.io/jam/wintergenjam2026
+- 备注：Official itch.io jam page checked 2026-12-23 (31 submissions at check time). Prize pool is conditional on at least 10 valid submissions from 10 different people. Submissions closed 2026-12-24 with 52 entries (official itch.io page checked 2026-12-25).
 
 ### 2026 百度创作者大赛
 
