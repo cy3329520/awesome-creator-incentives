@@ -30,9 +30,11 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [Focaccai AI Browser Game Jam 6](https://itch.io/jam/ai-jam-6) | Focaccai / itch.io | contest | active | 2027-01-04 | USD 500 in sponsor awards: Robutler Community Choice $100 to #1 overall; Xiolabs Publisher's Choice $100 x 3; IRT Multiplayer Award $100 to top online multiplayer game | [1](https://itch.io/jam/ai-jam-6) |
 | [EdenSpark Game Jam #5 — Miracles](https://edenspark.io/en/gamejam) | EdenSpark (Gaijin) | contest | active | 2027-01-04 | USD 5,000 for this jam, part of a USD 250,000 monthly-jam program (official EdenSpark gamejam page); per-place split not published on page read | [1](https://edenspark.io/en/gamejam) |
 | [Higgsfield Arena Zero Contest](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) | Higgsfield | contest | active | 2027-01-06 | USD 50,000 cash to one Grand Prix winner plus a Road to Originals grant in credits; 3 Finalists and 12 Honorable Mentions share credits (official blog) | [1](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) |
+| [Chroma Awards Season 2](https://chromaawards.com/) | Chroma Awards (incubated by ElevenLabs) | contest | active | 2027-01-07 | USD 450,000+ cash and travel-perk prize pool (official site): Creative Tools 245,250 / Film & TV 38,000 / Ad 38,000 / Music Video 24,000 / Game 20,500 / Behind-The-Scenes 17,000 / Student Awards 55,000 / Community Awards 25,750 | [1](https://chromaawards.com/) |
 | [KA-Mas Jam (KAPLAY winter jam)](https://itch.io/jam/kamas-jam) | itch.io / KAPLAY | contest | active | 2027-01-10 | USD 300 cash (1st 70 / 2nd 45 / 3rd 35 / 4th 25 / 5th 15 / 6th 10 plus USD 100 multiplayer challenge) plus game/Aseprite/GemShell keys, paid via Open Collective (official jam page) | [1](https://itch.io/jam/kamas-jam) |
 | [PicLumen x HappyWan AI Video Contest](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | [AI Action — Alibaba Cloud AI Film Awards](https://www.libtv.com/activity/83) | Alibaba Cloud / HappyWan (23 partner platforms) | contest | active | 2027-01-14 | CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page) | [1](https://www.libtv.com/activity/83) |
+| [Flick AI Film Festival 2027](https://flick.art/festival) | Flick (FLICKART, Inc.) | contest | active | 2027-01-15 | USD 27,500 cash across 8 awards: Best Film 10,000 + 1 year Flick Pro + Filmmaker Residency invitation; Best Animation 5,000; Best Direction 2,500; Best Story / Best Visual / Best Technical Innovation / Best LGBTQ+ Film / Audience Choice 2,000 each, several with Flick credits/mentorship (official festival page) | [1](https://flick.art/festival) [2](https://flick.art/festival/rules) |
 | [RunningHub New Year Submission — Annual Show](https://runninghub.cn/new-year-submission) | RunningHub | contest | active | 2027-01-21 | CNY 80,000: honor awards CNY 30,000 (best work 10k x1, narrative 5k x1, production 5k x1, excellence 1k x10) plus CNY 50,000 heat pool split among works with 500+ valid likes; stackable, pre-tax (official page) | [1](https://runninghub.cn/new-year-submission) |
 | Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [Genshin Impact Version 7.3 Strategy Guides Contest (HoYoLAB)](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
@@ -44,6 +46,7 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [5th Sci-Fi Planet Award](https://sfpaward.com) | Sci-Fi Planet Award / 2027 China Sci-Fi Convention | contest | active | 2027-01-31 | CNY 6,650,000 total support funds: sci-fi technology CNY 3,000,000, literature CNY 2,000,000, IP (game/film/theme creation) CNY 1,650,000; single project up to CNY 1,000,000 (official site) | [1](https://sfpaward.com) [2](http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html) |
 | [bilibili Creation Incentive Program](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames Developer Revenue Share](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
+| [Exa for Open Source](https://exa.ai/oss) | Exa | grant | active | — | USD 200,000 cash grants + USD 1,000,000 Exa credits total pool; selected projects up to USD 1,000/month cash (select projects only) plus USD 50-10,000/month in Exa credits, resetting monthly (official page) | [1](https://exa.ai/blog/exa-for-open-source) [2](https://exa.ai/oss) |
 | [make.fun Coding Bounties](https://make.fun/how-it-works) | make.fun | bounty | active | — | — | [1](https://make.fun/how-it-works) [2](https://make.fun/about) |
 | [OpenAI Codex for Open Source](https://openai.com/form/codex-for-oss/) | OpenAI | grant | active | — | Codex Open Source Fund of USD 1 million for API credits; selected maintainers may also receive 6 months of ChatGPT Pro with Codex and conditional Codex Security access | [1](https://openai.com/form/codex-for-oss/) [2](https://learn.chatgpt.com/community/codex-for-oss) [3](https://learn.chatgpt.com/docs/codex-for-oss-terms) |
 | Playgama Developer Revenue Share | Playgama | revenue-share | active | — | — | [1](https://playgama.com/blog/business-faqs/what-revenue-share-do-html5-game-portals/) [2](https://publishers.bitbite.games/guides/publish-on-playgama/) |
@@ -161,6 +164,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Sources: https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original
 - Notes: AI generation required and must happen inside the platform project; landscape 16:9/21:9 only, vertical not accepted; non-English works need English subtitles.
 
+### Chroma Awards Season 2
+
+- Platform: Chroma Awards (incubated by ElevenLabs) · Type: contest · Status: active · Deadline: 2027-01-07 · Last verified: 2026-12-26
+- Prize pool / share: USD 450,000+ cash and travel-perk prize pool (official site): Creative Tools 245,250 / Film & TV 38,000 / Ad 38,000 / Music Video 24,000 / Game 20,500 / Behind-The-Scenes 17,000 / Student Awards 55,000 / Community Awards 25,750
+- Eligibility: unknown — official page states no general age/region limit; Student Awards track is ages 18-25 (official site)
+- How to join: Submit on the official site during the Oct 19 - Jan 7 window, one category per project (Film & TV / Ad / Music Video / Game / Behind-The-Scenes); using sponsor tools (ElevenCreative, CapCut, Kling, OpenArt, Dreamina, MiniMax, PixVerse, LTX, TapNow, Luma, Adobe and others) also enters the Creative Tools cash awards; Student Awards for ages 18-25 include a paid summer 2027 internship opportunity; winners announced Feb 11 (official site)
+- Entry: https://chromaawards.com/
+- Sources: https://chromaawards.com/
+- Notes: AI filmmaking contest incubated by ElevenLabs with 100+ partners (official site). Official page gives the Jan 7 close date without a timezone; general age/region eligibility and entry fee not stated on the official page (unknown).
+
 ### KA-Mas Jam (KAPLAY winter jam)
 
 - Platform: itch.io / KAPLAY · Type: contest · Status: active · Deadline: 2027-01-10 · Last verified: 2026-12-25
@@ -190,6 +203,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://www.libtv.com/activity/83
 - Sources: https://www.libtv.com/activity/83
 - Notes: Official LibTV activity page (co-host) checked 2026-12-24; judging 2027-01-15 to 01-21, results 2027-01-21. Do not submit the same work on multiple platforms.
+
+### Flick AI Film Festival 2027
+
+- Platform: Flick (FLICKART, Inc.) · Type: contest · Status: active · Deadline: 2027-01-15 · Last verified: 2026-12-26
+- Prize pool / share: USD 27,500 cash across 8 awards: Best Film 10,000 + 1 year Flick Pro + Filmmaker Residency invitation; Best Animation 5,000; Best Direction 2,500; Best Story / Best Visual / Best Technical Innovation / Best LGBTQ+ Film / Audience Choice 2,000 each, several with Flick credits/mentorship (official festival page)
+- Eligibility: Worldwide except where prohibited by law; under-18s need parental consent; individuals or teams of up to 4; Flick employees/judges and family excluded (official rules)
+- How to join: Free entry: submit the film at flick.art/festival and post it publicly with the official watermark on YouTube/Instagram/TikTok/X, adding the link to the submission form. Categories: AI Short Film (1-20 min) / Long Form (20+ min) / Animation / Music Video / Vertical Drama (9:16) / Commercial (under 3 min) / LGBTQ+ Film. Work must be completed after 2026-03-01; non-English work needs English subtitles. Selections notified 2027-02-05, online premiere 2027-02-20 (official rules)
+- Entry: https://flick.art/festival
+- Sources: https://flick.art/festival · https://flick.art/festival/rules
+- Notes: AI must genuinely participate (generation/animation/editing/sound/VFX); making the whole film in Flick is encouraged, external tools allowed if disclosed in the submission; deceptive deepfakes banned (official rules).
 
 ### RunningHub New Year Submission — Annual Show
 
@@ -298,6 +321,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://developer.crazygames.com
 - Sources: https://manalens.dev/stores/crazygames · https://files.crazygames.com/documents/developer_terms_20230414.pdf
 - Notes: Monthly payouts once balance reaches EUR 100 per secondary summaries of official docs. Percentage unpublished, prizePool null.
+
+### Exa for Open Source
+
+- Platform: Exa · Type: grant · Status: active · Deadline: none published / ongoing · Last verified: 2026-12-26
+- Prize pool / share: USD 200,000 cash grants + USD 1,000,000 Exa credits total pool; selected projects up to USD 1,000/month cash (select projects only) plus USD 50-10,000/month in Exa credits, resetting monthly (official page)
+- Eligibility: Public GitHub repository under an OSI-approved license; forks, archived or disabled repos ineligible; no minimum commits or stars, any project size may apply (official page)
+- How to join: Apply free at exa.ai/oss with name/role, public GitHub repo, Exa team, intended use of credits and cash, and whether you would integrate Exa (official page)
+- Entry: https://exa.ai/oss
+- Sources: https://exa.ai/blog/exa-for-open-source · https://exa.ai/oss
+- Notes: Launched 2026-12-23 (official blog). Selected projects list Exa as a sponsor in their README via a custom link and, where applicable, recommend Exa as the default search provider. No published deadline; rolling applications.
 
 ### make.fun Coding Bounties
 
