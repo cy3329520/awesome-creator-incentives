@@ -20,11 +20,11 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 <!-- programs-table:start -->
 | Program | Platform | Type | Status | Deadline | Prize pool / share | Sources |
 |---|---|---|---|---|---|---|
-| [BiFu AI Creative Video Contest Season 2](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | active | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
 | Kuaishou AI New Star Director Program | Kuaishou | incentive | active | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
 | [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI x HappyWan x Alibaba Cloud AI Video Contest](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
+| [ReelFlix AI Series Competition](https://reelflix.app/competition) | ReelFlix | contest | active | 2026-12-31 | USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page) | [1](https://reelflix.app/competition) |
 | [TapTap Maker Creator Incentive Phase 2](https://taptap.cn/moment/882690602838264477) | TapTap | incentive | active | 2027-01-03 | Per post: CNY 5 base (Xiaohongshu 1,000+ impressions / Douyin 1,000+ plays / Bilibili 500+ plays) plus CNY 0.3 per valid like/favorite; cap CNY 1,000 per post, CNY 5,000 per person per phase, pre-tax (official post) | [1](https://taptap.cn/moment/882690602838264477) |
 | [The Sandbox 'Steal a...' Game Jam](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
 | [Focaccai AI Browser Game Jam 6](https://itch.io/jam/ai-jam-6) | Focaccai / itch.io | contest | active | 2027-01-04 | USD 500 in sponsor awards: Robutler Community Choice $100 to #1 overall; Xiolabs Publisher's Choice $100 x 3; IRT Multiplayer Award $100 to top online multiplayer game | [1](https://itch.io/jam/ai-jam-6) |
@@ -32,10 +32,13 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [Higgsfield Arena Zero Contest](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) | Higgsfield | contest | active | 2027-01-06 | USD 50,000 cash to one Grand Prix winner plus a Road to Originals grant in credits; 3 Finalists and 12 Honorable Mentions share credits (official blog) | [1](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) |
 | [Chroma Awards Season 2](https://chromaawards.com/) | Chroma Awards (incubated by ElevenLabs) | contest | active | 2027-01-07 | USD 450,000+ cash and travel-perk prize pool (official site): Creative Tools 245,250 / Film & TV 38,000 / Ad 38,000 / Music Video 24,000 / Game 20,500 / Behind-The-Scenes 17,000 / Student Awards 55,000 / Community Awards 25,750 | [1](https://chromaawards.com/) |
 | [KA-Mas Jam (KAPLAY winter jam)](https://itch.io/jam/kamas-jam) | itch.io / KAPLAY | contest | active | 2027-01-10 | USD 300 cash (1st 70 / 2nd 45 / 3rd 35 / 4th 25 / 5th 15 / 6th 10 plus USD 100 multiplayer challenge) plus game/Aseprite/GemShell keys, paid via Open Collective (official jam page) | [1](https://itch.io/jam/kamas-jam) |
+| [RUN Snow Surprise Game Jam](https://events.run.world/events/winterjam/) | RUN (run.world) | contest | active | 2027-01-11 | USD 20,000 total: 10 Editor's Choice winners from $10,000 down to $400 (intermediate amounts unknown) plus USD 500 Community Choice Vote; 50,000 free AI credits included (official page) | [1](https://events.run.world/events/winterjam/) |
+| [Topview HappyWan Challenge](https://www.topview.ai/activity/topview-happywan-challenge) | Topview | contest | active | 2027-01-12 | USD 20,000 cash across 15 awards: Grand Prize $6,000, Best Mini Film $5,000, Best Short Video $4,000, Best Visuals $1,000, Best Story $1,000, 6x Award of Excellence $300, 4x Social Media Popularity $300 (one per platform); plus 200,000 Topview credits pool and up to 10 free HappyWan generations (official page) | [1](https://www.topview.ai/activity/topview-happywan-challenge) |
 | [PicLumen x HappyWan AI Video Contest](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | [AI Action — Alibaba Cloud AI Film Awards](https://www.libtv.com/activity/83) | Alibaba Cloud / HappyWan (23 partner platforms) | contest | active | 2027-01-14 | CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page) | [1](https://www.libtv.com/activity/83) |
 | [Flick AI Film Festival 2027](https://flick.art/festival) | Flick (FLICKART, Inc.) | contest | active | 2027-01-15 | USD 27,500 cash across 8 awards: Best Film 10,000 + 1 year Flick Pro + Filmmaker Residency invitation; Best Animation 5,000; Best Direction 2,500; Best Story / Best Visual / Best Technical Innovation / Best LGBTQ+ Film / Audience Choice 2,000 each, several with Flick credits/mentorship (official festival page) | [1](https://flick.art/festival) [2](https://flick.art/festival/rules) |
 | [RunningHub New Year Submission — Annual Show](https://runninghub.cn/new-year-submission) | RunningHub | contest | active | 2027-01-21 | CNY 80,000: honor awards CNY 30,000 (best work 10k x1, narrative 5k x1, production 5k x1, excellence 1k x10) plus CNY 50,000 heat pool split among works with 500+ valid likes; stackable, pre-tax (official page) | [1](https://runninghub.cn/new-year-submission) |
+| Zhihui Hanfeng AIGC Creation Contest | Douyin / Xuzhou Yunlong District | contest | active | 2027-01-21 | CNY 110,000 total, 17 awards: 1st CNY 50,000 x1, 2nd CNY 15,000 x2, 3rd CNY 5,000 x3, excellence CNY 2,000 x4, memorial CNY 1,000 x7; each tier has a Douyin valid-likes threshold (100k/50k/30k/5k/1k), awards may be left vacant if thresholds unmet (official announcement via The Paper government channel) | [1](https://thepaper.cn/newsDetail_forward_34785942) |
 | Baidu AI Interactive Drama Creation Contest | Baidu / Baijiahao | contest | active | 2027-01-23 | Top prize CNY 150,000 (annual best interactive content); total pool not stated in sources found | [1](https://www.minglibiji.com/posts/zui-gao-15-wan-yuan-bai-du-kai-shi-qiang-ai-hu-dong-ju-chuan.html) |
 | [Genshin Impact Version 7.3 Strategy Guides Contest (HoYoLAB)](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [NTE V1.6 Fan Creation Event](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
@@ -60,22 +63,13 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [Fish Audio Christmas Holiday Host 2026](https://fish.audio/contests/christmas-holiday-host/?tab=rules) | Fish Audio | contest | ended | 2026-12-21 | USD 1,000 total: 10 prizes of USD 100 cash (6 main category + 4 special awards); one prize per person | [1](https://fish.audio/contests/christmas-holiday-host/?tab=rules) |
 | [Hupu Film Creator Recruitment Program](https://bbs.hupu.com/644158552.html) | Hupu | incentive | ended | 2026-12-22 | CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable | [1](https://bbs.hupu.com/644158552.html) |
 | [Winter GenJam 2026](https://itch.io/jam/wintergenjam2026) | hypolayer / itch.io | contest | ended | 2026-12-24 | USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10 | [1](https://itch.io/jam/wintergenjam2026) |
+| [BiFu AI Creative Video Contest Season 2](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | ended | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
 | 2026 Baidu Creator Contest | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## Details
 
 <!-- programs-sections:start -->
-### BiFu AI Creative Video Contest Season 2
-
-- Platform: BiFu · Type: contest · Status: active · Deadline: 2026-12-26 · Last verified: 2026-12-19
-- Prize pool / share: 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool
-- Eligibility: Global AI creators, independent animators and film teams per official post; age/region fine print unknown
-- How to join: Submit 2026-12-10 to 2026-12-26 23:59 (UTC+8), theme 'BB Boy: The Luxe Life'; one entry competes in both pools
-- Entry: https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging
-- Sources: https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging · https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html
-- Notes: Run by a trading platform; prizes paid in USDT. Check regional compliance before entering.
-
 ### Kuaishou AI New Star Director Program
 
 - Platform: Kuaishou · Type: incentive · Status: active · Deadline: 2026-12-27 · Last verified: 2026-12-22
@@ -113,6 +107,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - Sources: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
 - Notes: Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page).
+
+### ReelFlix AI Series Competition
+
+- Platform: ReelFlix · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-27
+- Prize pool / share: USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page)
+- Eligibility: 18+, worldwide where legal, solo or team (one named lead receives prize), up to 3 series per creator/team; original AI-made vertical drama, at least 20 clips of about 90 seconds (9:16, 720p+); main prizes require 40+ episodes, 60 ideal; English audio or English subtitles on every episode; series must not be a ReelFlix original or have won another competition
+- How to join: Submit free via the official entry form with one no-sign-in link (Drive/Dropbox/Vimeo/unlisted YouTube playlist) containing all clips, plus title/genre/language/summary and AI tools used; link must stay live until winners announced 2027-03-01; finalists 2027-02-15
+- Entry: https://reelflix.app/competition
+- Sources: https://reelflix.app/competition
+- Notes: AI required: generative AI must create the pictures (and voices/music if present); live-action series ineligible. Deadline timezone not stated on official page (unknown). Entrants keep ownership but grant ReelFlix free distribution/promotion rights.
 
 ### TapTap Maker Creator Incentive Phase 2
 
@@ -184,6 +188,26 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Sources: https://itch.io/jam/kamas-jam
 - Notes: AI-generated code/assets explicitly banned — listed for completeness, not an AI-creator route.
 
+### RUN Snow Surprise Game Jam
+
+- Platform: RUN (run.world) · Type: contest · Status: active · Deadline: 2027-01-11 · Last verified: 2026-12-27
+- Prize pool / share: USD 20,000 total: 10 Editor's Choice winners from $10,000 down to $400 (intermediate amounts unknown) plus USD 500 Community Choice Vote; 50,000 free AI credits included (official page)
+- Eligibility: Solo or team, no size cap; game built in RUN Game Studio or rundot CLI around theme 'Snow Surprise'; new game or existing game with a substantial new themed event/mode built during the jam; original ideas only, no 1:1 clones or copyrighted characters/art; age/region limits unknown (not stated on official page)
+- How to join: Build Dec 17, 2026 - Jan 11, 2027, publish to public, then enter via 'Enter the jam' in Creator Hub before Jan 11 12:00 PT (publishing alone does not enter); community voting Jan 11-15, winners after judging closes Jan 15 12:00 PT
+- Entry: https://events.run.world/events/winterjam/
+- Sources: https://events.run.world/events/winterjam/
+- Notes: AI-built platform (describe game in plain English / CLI); AI effectively required. Free to enter; published entries also earn revenue share per official page.
+
+### Topview HappyWan Challenge
+
+- Platform: Topview · Type: contest · Status: active · Deadline: 2027-01-12 · Last verified: 2026-12-27
+- Prize pool / share: USD 20,000 cash across 15 awards: Grand Prize $6,000, Best Mini Film $5,000, Best Short Video $4,000, Best Visuals $1,000, Best Story $1,000, 6x Award of Excellence $300, 4x Social Media Popularity $300 (one per platform); plus 200,000 Topview credits pool and up to 10 free HappyWan generations (official page)
+- Eligibility: Short Video 30-45s or Mini Film over 45s; at least 70% HappyWan footage generated on Topview; min 720p, 16:9 or 9:16; original/licensed material; age/region limits unknown (not stated on official page)
+- How to join: Create on Topview with HappyWan, add official challenge watermark, publish publicly on X/Instagram/YouTube/TikTok with #TopviewAI #HappyWan #TopviewHappyWanChallenge, then submit via challenge page with social links and Topview project link before 2027-01-12 23:59:59 UTC; free-generation applications close 2026-12-31
+- Entry: https://www.topview.ai/activity/topview-happywan-challenge
+- Sources: https://www.topview.ai/activity/topview-happywan-challenge
+- Notes: AI required (HappyWan >=70%); other tools allowed for voiceover/music/editing/subtitles. Distinct USD 20,000 Topview pool; eligible entries are also forwarded to the AI Action Alibaba Cloud awards listed separately.
+
 ### PicLumen x HappyWan AI Video Contest
 
 - Platform: PicLumen / HappyWan · Type: contest · Status: active · Deadline: 2027-01-14 · Last verified: 2026-12-22
@@ -223,6 +247,15 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://runninghub.cn/new-year-submission
 - Sources: https://runninghub.cn/new-year-submission
 - Notes: AI creation event, AI not banned. Collection 2026-12-21 to 2027-01-21 23:59; results late Jan 2027.
+
+### Zhihui Hanfeng AIGC Creation Contest
+
+- Platform: Douyin / Xuzhou Yunlong District · Type: contest · Status: active · Deadline: 2027-01-21 · Last verified: 2026-12-27
+- Prize pool / share: CNY 110,000 total, 17 awards: 1st CNY 50,000 x1, 2nd CNY 15,000 x2, 3rd CNY 5,000 x3, excellence CNY 2,000 x4, memorial CNY 1,000 x7; each tier has a Douyin valid-likes threshold (100k/50k/30k/5k/1k), awards may be left vacant if thresholds unmet (official announcement via The Paper government channel)
+- Eligibility: AIGC creators nationwide (China); Han-culture historical story theme; single video at least 1 minute, 720p+ (1080P recommended), Chinese subtitles required, AIGC footage at least 70%; age limit unknown
+- How to join: Publish original work on Douyin with the contest hashtags, then submit registration form and work link via the entry channel on the official Douyin account before 2027-01-21 24:00; ranking by valid likes after review, likes counted until 2027-01-31 16:00
+- Sources: https://thepaper.cn/newsDetail_forward_34785942
+- Notes: AI required (AIGC >=70%). No public web entry URL; registration entry is inside the official Douyin account, so entryUrl is null. Fake likes disqualify.
 
 ### Baidu AI Interactive Drama Creation Contest
 
@@ -458,6 +491,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://itch.io/jam/wintergenjam2026
 - Sources: https://itch.io/jam/wintergenjam2026
 - Notes: Official itch.io jam page checked 2026-12-23 (31 submissions at check time). Prize pool is conditional on at least 10 valid submissions from 10 different people. Submissions closed 2026-12-24 with 52 entries (official itch.io page checked 2026-12-25).
+
+### BiFu AI Creative Video Contest Season 2
+
+- Platform: BiFu · Type: contest · Status: ended · Deadline: 2026-12-26 · Last verified: 2026-12-27
+- Prize pool / share: 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool
+- Eligibility: Global AI creators, independent animators and film teams per official post; age/region fine print unknown
+- How to join: Submit 2026-12-10 to 2026-12-26 23:59 (UTC+8), theme 'BB Boy: The Luxe Life'; one entry competes in both pools
+- Entry: https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging
+- Sources: https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging · https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html
+- Notes: Run by a trading platform; prizes paid in USDT. Check regional compliance before entering.
 
 ### 2026 Baidu Creator Contest
 
