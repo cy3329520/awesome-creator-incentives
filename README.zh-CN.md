@@ -20,7 +20,7 @@ English: [README.md](README.md)
 <!-- programs-table:start -->
 | 计划 | 平台 | 类型 | 状态 | 截止 | 奖金池/分成 | 来源 |
 |---|---|---|---|---|---|---|
-| 快手 AI 新星导演计划 | Kuaishou | incentive | active | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
+| [Dobogó AI 短剧大赛 2027](https://studio.dobogo.app/awards/en/) | Dobogo | contest | active | 2026-12-30 | USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page) | [1](https://studio.dobogo.app/awards/en/) |
 | [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
 | 番茄小说「万象新章」计划第二期 | Fanqie Novel (番茄小说) | contest | active | 2026-12-31 | Reported: CNY 100,000 'New Chapter Pioneer' pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month's listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; confirm on the official page | [1](https://fanqienovel.com/writer/zone/article/7707236305431707710) [2](https://www.feelfish.com/en/resources/news/2026-12-05) |
 | [FlovaAI × HappyWan × 阿里云 AI 视频大赛](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
@@ -34,6 +34,7 @@ English: [README.md](README.md)
 | [KA-Mas Jam（KAPLAY 冬季 Jam）](https://itch.io/jam/kamas-jam) | itch.io / KAPLAY | contest | active | 2027-01-10 | USD 300 cash (1st 70 / 2nd 45 / 3rd 35 / 4th 25 / 5th 15 / 6th 10 plus USD 100 multiplayer challenge) plus game/Aseprite/GemShell keys, paid via Open Collective (official jam page) | [1](https://itch.io/jam/kamas-jam) |
 | [RUN Snow Surprise AI 游戏 Jam](https://events.run.world/events/winterjam/) | RUN (run.world) | contest | active | 2027-01-11 | USD 20,000 total: 10 Editor's Choice winners from $10,000 down to $400 (intermediate amounts unknown) plus USD 500 Community Choice Vote; 50,000 free AI credits included (official page) | [1](https://events.run.world/events/winterjam/) |
 | [Topview × HappyWan AI 视频挑战赛](https://www.topview.ai/activity/topview-happywan-challenge) | Topview | contest | active | 2027-01-12 | USD 20,000 cash across 15 awards: Grand Prize $6,000, Best Mini Film $5,000, Best Short Video $4,000, Best Visuals $1,000, Best Story $1,000, 6x Award of Excellence $300, 4x Social Media Popularity $300 (one per platform); plus 200,000 Topview credits pool and up to 10 free HappyWan generations (official page) | [1](https://www.topview.ai/activity/topview-happywan-challenge) |
+| [Winter Flowjam 2027 游戏开发大赛](https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card) | Flowlab (itch.io) | contest | active | 2027-01-12 | Steam gift cards: 1st $100, 2nd $50, 3rd $25 (official jam page) | [1](https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card) |
 | [PicLumen × HappyWan AI 视频大赛](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | [AI Action 阿里云 AI 影像创作大赛](https://www.libtv.com/activity/83) | Alibaba Cloud / HappyWan (23 partner platforms) | contest | active | 2027-01-14 | CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page) | [1](https://www.libtv.com/activity/83) |
 | [Flick AI 电影节 2027](https://flick.art/festival) | Flick (FLICKART, Inc.) | contest | active | 2027-01-15 | USD 27,500 cash across 8 awards: Best Film 10,000 + 1 year Flick Pro + Filmmaker Residency invitation; Best Animation 5,000; Best Direction 2,500; Best Story / Best Visual / Best Technical Innovation / Best LGBTQ+ Film / Audience Choice 2,000 each, several with Flick credits/mentorship (official festival page) | [1](https://flick.art/festival) [2](https://flick.art/festival/rules) |
@@ -47,6 +48,8 @@ English: [README.md](README.md)
 | [Tripothon S1.5 游戏 Jam：Chapter Zero（Tripo AI）](https://studio.tripo3d.ai/event/gamejam-2027) | Tripo AI / itch.io | contest | active | 2027-01-31 | Up to USD 74,200 cash: Global Champion $10,000 / Runner-up $8,000 / Third $5,000; four tracks each $2,000/$1,800/$1,500; Outstanding Game $1,000 x up to 20; eight special awards $1,000-$2,000 (official itch.io jam page) | [1](https://itch.io/jam/tripo-game-jam-chapter-zero) |
 | [首届「飞兔兔杯」AI 短剧创作扶持计划](https://ss.feitoto.com) | China Youth Daily / Feitoto | contest | active | 2027-01-31 | CNY 1,000,000 cash: 35 unit-recommended works x CNY 25,000 plus 1 committee special recommendation CNY 125,000 (pre-tax), plus compute support and certificates | [1](https://ss.feitoto.com) [2](https://qmzhengji.com/2665.html) |
 | [第五届科幻星球大赛](https://sfpaward.com) | Sci-Fi Planet Award / 2027 China Sci-Fi Convention | contest | active | 2027-01-31 | CNY 6,650,000 total support funds: sci-fi technology CNY 3,000,000, literature CNY 2,000,000, IP (game/film/theme creation) CNY 1,650,000; single project up to CNY 1,000,000 (official site) | [1](https://sfpaward.com) [2](http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html) |
+| [TapTap × 鸣潮4.0版本创作激励](https://taptap.cn/moment/882697398101477603) | TapTap | incentive | active | 2027-02-01 | TOP1-3: CNY 500 + 3000 Astrite + keyboard; TOP4-6: CNY 300 + 2000 Astrite + acrylic stand; TOP7-10: CNY 200 + 1000 Astrite + badge; excellence awards CNY 100 + badge (count unknown); cash paid pre-tax via TapTap creator center within 60 working days after info collection (official activity post) | [1](https://taptap.cn/moment/882697398101477603) |
+| [第三届「GuangzhouWow杯」短剧大赛](http://mcoss.gz-cmc.cn/cos-h5/index.html#/collects/index?activityId=6a27be10e4b01273dccf5c3c) | Guangzhou Daily International Communication Center | contest | active | 2027-03-31 | Finished-film awards CNY 30,000 total (1st CNY 10,000 x1, 2nd CNY 3,000 x2, 3rd CNY 1,000 x6, popularity CNY 500 x10) plus a CNY 150,000 incubation fund awarded via screening/interview (official announcement) | [1](https://news.dayoo.com/gzrbrmt/202612/23/170614_55036268.htm) |
 | [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames 开发者分成](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
 | [Exa 开源维护者扶持计划](https://exa.ai/oss) | Exa | grant | active | — | USD 200,000 cash grants + USD 1,000,000 Exa credits total pool; selected projects up to USD 1,000/month cash (select projects only) plus USD 50-10,000/month in Exa credits, resetting monthly (official page) | [1](https://exa.ai/blog/exa-for-open-source) [2](https://exa.ai/oss) |
@@ -64,20 +67,22 @@ English: [README.md](README.md)
 | [虎扑影视创作者招募计划](https://bbs.hupu.com/644158552.html) | Hupu | incentive | ended | 2026-12-22 | CNY 6,666 shared pool for creators with 8+ active creation days; CNY 100 per featured post (3/week); CNY 200 x 3 excellent authors (5+ posts); stackable | [1](https://bbs.hupu.com/644158552.html) |
 | [Winter GenJam 2026 AI 游戏 Jam](https://itch.io/jam/wintergenjam2026) | hypolayer / itch.io | contest | ended | 2026-12-24 | USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10 | [1](https://itch.io/jam/wintergenjam2026) |
 | [BiFu AI 创意视频大赛第二季](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | ended | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
+| 快手 AI 新星导演计划 | Kuaishou | incentive | ended | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
 | 2026 百度创作者大赛 | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## 详情
 
 <!-- programs-sections:start -->
-### 快手 AI 新星导演计划
+### Dobogó AI 短剧大赛 2027
 
-- 平台：Kuaishou · 类型：incentive · 状态：active · 截止：2026-12-27 · 最后核实：2026-12-22
-- 奖金池/分成：Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool)
-- 资格门槛：AI short-drama creators; submit a collection of at least 2 episodes, each at least 1 minute, via the AI National Creation Season phase 2 in the Kuaishou app (secondary reporting; official rules page not publicly linked)
-- 参与方式：In the Kuaishou app, search AI全民创作季 (AI National Creation Season) and submit before 2026-12-27; director-program signing is by selection, its own deadline is unknown
-- 来源：https://www.ithome.com/1/043/931.htm
-- 备注：Launched 2026-12-17 per IT Home reporting; official entry is in-app only, so entryUrl is null and figures are as reported, not confirmed on a public official rules page.
+- 平台：Dobogo · 类型：contest · 状态：active · 截止：2026-12-30 · 最后核实：2026-12-28
+- 奖金池/分成：USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page)
+- 资格门槛：Ages 19+, worldwide, individuals/teams/studios, free to enter; AI-generated series in any language with any AI tools; landscape 16:9 or 21:9, at least 1920px wide, no runtime limit, no burned-in subtitles; 9 listed genres, 13+ rating; previously released or awarded series allowed
+- 参与方式：Sign up and apply as a director with a portfolio link; after approval, upload a pilot episode plus series synopsis in Director Studio and opt in to the Awards before 2026-12-30 (timezone unknown)
+- 官方入口：https://studio.dobogo.app/awards/en/
+- 来源：https://studio.dobogo.app/awards/en/
+- 备注：AI required. Audience picks carry most weight each round; choosing exclusive release means taking down copies elsewhere. Real people, unlicensed music/characters, and excessively violent or explicit content are banned.
 
 ### 番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）
 
@@ -100,7 +105,7 @@ English: [README.md](README.md)
 
 ### FlovaAI × HappyWan × 阿里云 AI 视频大赛
 
-- 平台：FlovaAI · 类型：contest · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-18
+- 平台：FlovaAI · 类型：contest · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-28
 - 奖金池/分成：USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each
 - 资格门槛：Video at least 2 minutes, first published 2026-12-08 to 2026-12-31 23:59 PST on TikTok, Instagram Reels or X; all footage generated within Flova and at least 70% of runtime HappyWan via Flova Agent; FlovaAI x HappyWan logo watermark throughout, exact caption statement and #flovaai #happywan hashtags; keep video public at least 6 months
 - 参与方式：Publish the video, then submit via the official contest page by 2026-12-31 23:59 PST with platform username/link, 16:9 poster, Flova project link and account/contact email
@@ -110,7 +115,7 @@ English: [README.md](README.md)
 
 ### ReelFlix AI 竖屏短剧大赛
 
-- 平台：ReelFlix · 类型：contest · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-27
+- 平台：ReelFlix · 类型：contest · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-28
 - 奖金池/分成：USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page)
 - 资格门槛：18+, worldwide where legal, solo or team (one named lead receives prize), up to 3 series per creator/team; original AI-made vertical drama, at least 20 clips of about 90 seconds (9:16, 720p+); main prizes require 40+ episodes, 60 ideal; English audio or English subtitles on every episode; series must not be a ReelFlix original or have won another competition
 - 参与方式：Submit free via the official entry form with one no-sign-in link (Drive/Dropbox/Vimeo/unlisted YouTube playlist) containing all clips, plus title/genre/language/summary and AI tools used; link must stay live until winners announced 2027-03-01; finalists 2027-02-15
@@ -207,6 +212,16 @@ English: [README.md](README.md)
 - 官方入口：https://www.topview.ai/activity/topview-happywan-challenge
 - 来源：https://www.topview.ai/activity/topview-happywan-challenge
 - 备注：AI required (HappyWan >=70%); other tools allowed for voiceover/music/editing/subtitles. Distinct USD 20,000 Topview pool; eligible entries are also forwarded to the AI Action Alibaba Cloud awards listed separately.
+
+### Winter Flowjam 2027 游戏开发大赛
+
+- 平台：Flowlab (itch.io) · 类型：contest · 状态：active · 截止：2027-01-12 · 最后核实：2026-12-28
+- 奖金池/分成：Steam gift cards: 1st $100, 2nd $50, 3rd $25 (official jam page)
+- 资格门槛：Anyone anywhere with a free Flowlab account; only games made with Flowlab; do not start before the theme announcement on 2026-12-28; third-party art/music must be legally usable and credited
+- 参与方式：Join the jam on itch.io, build in Flowlab after the theme drops, and submit before the close; entrants vote on creativity/art/fun/theme
+- 官方入口：https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card
+- 来源：https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card
+- 备注：Jam page text says submissions close Jan 11 while itch metadata says Jan 12, 2027 4:59 AM (timezone unknown). AI policy not stated on the official page: unknown.
 
 ### PicLumen × HappyWan AI 视频大赛
 
@@ -334,6 +349,26 @@ English: [README.md](README.md)
 - 官方入口：https://sfpaward.com
 - 来源：https://sfpaward.com · http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html
 - 备注：Registration 2026-12-18 to 2027-01-31 per official site.
+
+### TapTap × 鸣潮4.0版本创作激励
+
+- 平台：TapTap · 类型：incentive · 状态：active · 截止：2027-02-01 · 最后核实：2026-12-28
+- 奖金池/分成：TOP1-3: CNY 500 + 3000 Astrite + keyboard; TOP4-6: CNY 300 + 2000 Astrite + acrylic stand; TOP7-10: CNY 200 + 1000 Astrite + badge; excellence awards CNY 100 + badge (count unknown); cash paid pre-tax via TapTap creator center within 60 working days after info collection (official activity post)
+- 资格门槛：Original first-published Wuthering Waves 4.0 guides or fan works in the TapTap Wuthering Waves section with the #鸣潮创作激励 tag; Alipay bound to matching real-name identity required to claim cash; physical prizes ship within mainland China only
+- 参与方式：Post in the TapTap Wuthering Waves section with the #鸣潮创作激励 hashtag between 2026-12-22 and 2027-02-01 (timezone not stated, unknown)
+- 官方入口：https://taptap.cn/moment/882697398101477603
+- 来源：https://taptap.cn/moment/882697398101477603
+- 备注：AI-generated works are explicitly excluded by the official rules.
+
+### 第三届「GuangzhouWow杯」短剧大赛
+
+- 平台：Guangzhou Daily International Communication Center · 类型：contest · 状态：active · 截止：2027-03-31 · 最后核实：2026-12-28
+- 奖金池/分成：Finished-film awards CNY 30,000 total (1st CNY 10,000 x1, 2nd CNY 3,000 x2, 3rd CNY 1,000 x6, popularity CNY 500 x10) plus a CNY 150,000 incubation fund awarded via screening/interview (official announcement)
+- 资格门槛：Greater Bay Area university staff/students and members of the public (official wording; regional limit unknown); original work, finished film up to 3 minutes (exceptions possible), MP4 landscape or portrait, at least 1920x1080 or 1080x1920, 25fps+, Chinese-English subtitles; music must be original or commercially licensed
+- 参与方式：Submit via the official portals linked in the Guangzhou Daily announcement (separate portals for the finished-film and incubation awards); deadline extended by official notice on 2026-12-23 from 2026-12-30 to 2027-03-31
+- 官方入口：http://mcoss.gz-cmc.cn/cos-h5/index.html#/collects/index?activityId=6a27be10e4b01273dccf5c3c
+- 来源：https://news.dayoo.com/gzrbrmt/202612/23/170614_55036268.htm
+- 备注：AIGC explicitly encouraged; AI-generated shots must carry an "AI生成" watermark label.
 
 ### 哔哩哔哩创作激励计划
 
@@ -501,6 +536,15 @@ English: [README.md](README.md)
 - 官方入口：https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging
 - 来源：https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging · https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html
 - 备注：Run by a trading platform; prizes paid in USDT. Check regional compliance before entering.
+
+### 快手 AI 新星导演计划
+
+- 平台：Kuaishou · 类型：incentive · 状态：ended · 截止：2026-12-27 · 最后核实：2026-12-28
+- 奖金池/分成：Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool)
+- 资格门槛：AI short-drama creators; submit a collection of at least 2 episodes, each at least 1 minute, via the AI National Creation Season phase 2 in the Kuaishou app (secondary reporting; official rules page not publicly linked)
+- 参与方式：In the Kuaishou app, search AI全民创作季 (AI National Creation Season) and submit before 2026-12-27; director-program signing is by selection, its own deadline is unknown
+- 来源：https://www.ithome.com/1/043/931.htm
+- 备注：Launched 2026-12-17 per IT Home reporting; official entry is in-app only, so entryUrl is null and figures are as reported, not confirmed on a public official rules page. Submission closed 2026-12-27; no extension found as of 2026-12-28.
 
 ### 2026 百度创作者大赛
 
