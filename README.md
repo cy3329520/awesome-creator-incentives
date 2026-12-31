@@ -20,9 +20,7 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 <!-- programs-table:start -->
 | Program | Platform | Type | Status | Deadline | Prize pool / share | Sources |
 |---|---|---|---|---|---|---|
-| [Dobogo AI Series Awards 2027](https://studio.dobogo.app/awards/en/) | Dobogo | contest | active | 2026-12-30 | USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page) | [1](https://studio.dobogo.app/awards/en/) |
 | [Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
-| [FlovaAI x HappyWan x Alibaba Cloud AI Video Contest](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2026-12-31 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
 | [ReelFlix AI Series Competition](https://reelflix.app/competition) | ReelFlix | contest | active | 2026-12-31 | USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page) | [1](https://reelflix.app/competition) |
 | [Slapjam #4: Monthly AI Game Jam](https://itch.io/jam/slapjam-ai-4) | itch.io / Slapjam | contest | active | 2026-12-31 | USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) plus sponsor credits/memberships (official jam page) | [1](https://itch.io/jam/slapjam-ai-4) |
 | [OMNI International AI Film Festival TOKYO 2027](https://filmfreeway.com/omni-tokyo) | OMNI TOKYO | contest | active | 2027-01-01 | Over JPY 500,000 total: Best Short Film JPY 100,000, Best Animation JPY 100,000, Best Commercial JPY 50,000, Special/Jury Awards JPY 50,000 each (count unknown); multiple awards stack (official page) | [1](https://omnitokyo.com/2027) [2](https://filmfreeway.com/omni-tokyo) |
@@ -33,11 +31,14 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [Higgsfield Arena Zero Contest](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) | Higgsfield | contest | active | 2027-01-06 | USD 50,000 cash to one Grand Prix winner plus a Road to Originals grant in credits; 3 Finalists and 12 Honorable Mentions share credits (official blog) | [1](https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original) |
 | [Chroma Awards Season 2](https://chromaawards.com/) | Chroma Awards (incubated by ElevenLabs) | contest | active | 2027-01-07 | USD 450,000+ cash and travel-perk prize pool (official site): Creative Tools 245,250 / Film & TV 38,000 / Ad 38,000 / Music Video 24,000 / Game 20,500 / Behind-The-Scenes 17,000 / Student Awards 55,000 / Community Awards 25,750 | [1](https://chromaawards.com/) |
 | [KA-Mas Jam (KAPLAY winter jam)](https://itch.io/jam/kamas-jam) | itch.io / KAPLAY | contest | active | 2027-01-10 | USD 300 cash (1st 70 / 2nd 45 / 3rd 35 / 4th 25 / 5th 15 / 6th 10 plus USD 100 multiplayer challenge) plus game/Aseprite/GemShell keys, paid via Open Collective (official jam page) | [1](https://itch.io/jam/kamas-jam) |
+| Hongguo AI Charity Short Drama Creation Contest | Hongguo Short Drama (红果短剧) / ByteDance Charity | contest | active | 2027-01-10 | CNY 2,000,000 cash total (official launch reports): stage-1 shortlist 20 works x CNY 50,000 guaranteed; stage-2 first prize CNY 500,000, second CNY 300,000, third CNY 100,000, excellence 2 x CNY 50,000 guaranteed amounts (breakdown per secondary summary of official rules); plus promotion resources | [1](https://news.bjd.com.cn/2026/12/25/12080910.shtml) [2](https://tidux.ovoocx.workers.dev/articles/hongguo-ai-charity-short-drama-contest-2026) |
 | [RUN Snow Surprise Game Jam](https://events.run.world/events/winterjam/) | RUN (run.world) | contest | active | 2027-01-11 | USD 20,000 total: 10 Editor's Choice winners from $10,000 down to $400 (intermediate amounts unknown) plus USD 500 Community Choice Vote; 50,000 free AI credits included (official page) | [1](https://events.run.world/events/winterjam/) |
 | [Topview HappyWan Challenge](https://www.topview.ai/activity/topview-happywan-challenge) | Topview | contest | active | 2027-01-12 | USD 20,000 cash across 15 awards: Grand Prize $6,000, Best Mini Film $5,000, Best Short Video $4,000, Best Visuals $1,000, Best Story $1,000, 6x Award of Excellence $300, 4x Social Media Popularity $300 (one per platform); plus 200,000 Topview credits pool and up to 10 free HappyWan generations (official page) | [1](https://www.topview.ai/activity/topview-happywan-challenge) |
 | [Winter Flowjam 2027](https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card) | Flowlab (itch.io) | contest | active | 2027-01-12 | Steam gift cards: 1st $100, 2nd $50, 3rd $25 (official jam page) | [1](https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card) |
+| [FlovaAI x HappyWan x Alibaba Cloud AI Video Contest](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) | FlovaAI | contest | active | 2027-01-14 | USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each | [1](https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/) |
 | [PicLumen x HappyWan AI Video Contest](https://www.piclumen.com/piclumen-happywan-creator-challenge/) | PicLumen / HappyWan | contest | active | 2027-01-14 | USD 2,250 cash + 190,000 Lumens total; grand prize USD 1,500 + 50,000 Lumens | [1](https://www.piclumen.com/piclumen-happywan-creator-challenge/) |
 | [AI Action — Alibaba Cloud AI Film Awards](https://www.libtv.com/activity/83) | Alibaba Cloud / HappyWan (23 partner platforms) | contest | active | 2027-01-14 | CNY 1,200,000 cash: long-form track CNY 650,000 (350k/200k/100k), short-form track CNY 350,000 (200k/100k/50k + 10 Mac mini), 4K picks CNY 200,000 (5 x 40k); gold/silver/bronze include Berlin festival screening trip (official LibTV activity page) | [1](https://www.libtv.com/activity/83) |
+| [OpenArt x Kling Global Original Animation Challenge](https://x.com/openart_ai/status/2138275761228587182) | OpenArt x Kling AI | contest | active | 2027-01-14 | USD 28,000 cash across 16 awards (official OpenArt post): Grand Jury Prize USD 5,000, 6 genre winners USD 2,000 each, 6 genre runners-up USD 1,000 each, 3 Artistic Achievement Awards sharing USD 5,000 (breakdown per secondary summary) | [1](https://x.com/openart_ai/status/2138275761228587182) [2](https://vidfare.com/ai-video-contests) |
 | [Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2](https://fanqienovel.com/writer/zone/article/7714307487918211096) | Fanqie Novel (番茄小说) | contest | active | 2027-01-15 | CNY 100,000 New Chapter Pioneer pool split among authors who sign within 48 hours of a theme opening, plus a potential award (20% of the month listening/reading revenue share, capped at CNY 10,000) and CNY 500 excellence awards; the three stack (official phase-2 page) | [1](https://fanqienovel.com/writer/zone/article/7714307487918211096) |
 | [Flick AI Film Festival 2027](https://flick.art/festival) | Flick (FLICKART, Inc.) | contest | active | 2027-01-15 | USD 27,500 cash across 8 awards: Best Film 10,000 + 1 year Flick Pro + Filmmaker Residency invitation; Best Animation 5,000; Best Direction 2,500; Best Story / Best Visual / Best Technical Innovation / Best LGBTQ+ Film / Audience Choice 2,000 each, several with Flick credits/mentorship (official festival page) | [1](https://flick.art/festival) [2](https://flick.art/festival/rules) |
 | ["10,000 Parallel Universes" x Kling Original Animation Contest (TapNow Track)](https://app.tapnow.ai/event/88) | TapNow x Kling AI | contest | active | 2027-01-15 | USD 60,000 cash (First Prize $20,000; Best Animated Serial Series $8,000; Most Potential Animation IP $8,000; Best Original Character $3,000; Most Mind-Blowing $3,000; 8 professional awards $1,000 each; 100 Shortlist Awards $100 each) plus TapNow points (not cash); first-prize winner advances to the Kling NEXTGEN fund selection (USD 150,000 support under contract) | [1](https://app.tapnow.ai/event/88) |
@@ -56,8 +57,10 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [5th Sci-Fi Planet Award](https://sfpaward.com) | Sci-Fi Planet Award / 2027 China Sci-Fi Convention | contest | active | 2027-01-31 | CNY 6,650,000 total support funds: sci-fi technology CNY 3,000,000, literature CNY 2,000,000, IP (game/film/theme creation) CNY 1,650,000; single project up to CNY 1,000,000 (official site) | [1](https://sfpaward.com) [2](http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html) |
 | [Slapjam #5: Monthly AI Game Jam (January 2027)](https://itch.io/jam/slapjam-ai-5) | itch.io / Slapjam | contest | active | 2027-01-31 | USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) (official jam page) | [1](https://itch.io/jam/slapjam-ai-5) |
 | [TapTap x Wuthering Waves 4.0 Creator Incentive](https://taptap.cn/moment/882697398101477603) | TapTap | incentive | active | 2027-02-01 | TOP1-3: CNY 500 + 3000 Astrite + keyboard; TOP4-6: CNY 300 + 2000 Astrite + acrylic stand; TOP7-10: CNY 200 + 1000 Astrite + badge; excellence awards CNY 100 + badge (count unknown); cash paid pre-tax via TapTap creator center within 60 working days after info collection (official activity post) | [1](https://taptap.cn/moment/882697398101477603) |
+| [Douyin AI Drama 'Wanxiang Plan' Innovation Contest](https://mp.weixin.qq.com/s/w2lPq29gFYkrhalnbUtjyg) | Douyin Group Short Drama Copyright Center / Hongguo | contest | active | 2027-02-28 | Shortlist about 40 works x CNY 20,000; ultimate awards CNY 500,000 x1, CNY 200,000 x2, CNY 100,000 x3 (CNY 1,200,000 ultimate cash per secondary listing); shortlist and one ultimate award stack, so one series can receive up to CNY 520,000 on top of regular revenue share, plus up to CNY 500,000 in promotion resources (secondary reports) | [1](https://mp.weixin.qq.com/s/w2lPq29gFYkrhalnbUtjyg) [2](https://ishejishi.com/competition/comp-film/wanxiang-ai-drama.html) [3](https://duan.cn/story/8674fc13-95e6-4650-8870-b9372d853569) |
 | [EU-China Film Festival AI Cinema & Future Storytelling Section 2027](https://eucnff.com/ai-cinema/call-for-entries-en) | EU-China Film Festival | contest | active | 2027-03-15 | EUR 18,000 cash: 18 winning places x EUR 1,000 (9 awards - 4 category + 5 professional - each with one China-produced and one international winner); 8 Industry Innovation Awards carry no cash prize (official call page) | [1](https://eucnff.com/ai-cinema/call-for-entries-en) |
 | [3rd GuangzhouWow Cup Short Drama Contest](http://mcoss.gz-cmc.cn/cos-h5/index.html#/collects/index?activityId=6a27be10e4b01273dccf5c3c) | Guangzhou Daily International Communication Center | contest | active | 2027-03-31 | Finished-film awards CNY 30,000 total (1st CNY 10,000 x1, 2nd CNY 3,000 x2, 3rd CNY 1,000 x6, popularity CNY 500 x10) plus a CNY 150,000 incubation fund awarded via screening/interview (official announcement) | [1](https://news.dayoo.com/gzrbrmt/202612/23/170614_55036268.htm) |
+| WeChat Channels Native Short Drama Incentive 2027 Q1 | WeChat Channels (微信视频号) | incentive | active | 2027-03-31 | Cash incentives, no fixed pool published: hit dramas over 100M plays can receive up to CNY 5,000,000 extra per series; quality dramas in the 'Kan Yi Kan' short-drama surface up to 120% of revenue and qualifying serialised series about 3x average revenue (secondary reports of the official plan); exact rates/guarantees unknown | [1](http://jjckb.xinhuanet.com/20261228/19741bc98e574a1fa46515bdc10179f7/c.html) [2](https://duan.cn/items/ocw90tg73wkhmgfp0mf4g376m) |
 | [bilibili Creation Incentive Program](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames Developer Revenue Share](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
 | [Exa for Open Source](https://exa.ai/oss) | Exa | grant | active | — | USD 200,000 cash grants + USD 1,000,000 Exa credits total pool; selected projects up to USD 1,000/month cash (select projects only) plus USD 50-10,000/month in Exa credits, resetting monthly (official page) | [1](https://exa.ai/blog/exa-for-open-source) [2](https://exa.ai/oss) |
@@ -76,71 +79,52 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 | [Winter GenJam 2026](https://itch.io/jam/wintergenjam2026) | hypolayer / itch.io | contest | ended | 2026-12-24 | USD 250 conditional pool: 1st $125 / 2nd $75 / 3rd $30 / 4th $10 / 5th $10 | [1](https://itch.io/jam/wintergenjam2026) |
 | [BiFu AI Creative Video Contest Season 2](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | ended | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
 | Kuaishou AI New Star Director Program | Kuaishou | incentive | ended | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
+| [Dobogo AI Series Awards 2027](https://studio.dobogo.app/awards/en/) | Dobogo | contest | ended | 2026-12-30 | USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page) | [1](https://studio.dobogo.app/awards/en/) |
 | 2026 Baidu Creator Contest | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## Details
 
 <!-- programs-sections:start -->
-### Dobogo AI Series Awards 2027
-
-- Platform: Dobogo · Type: contest · Status: active · Deadline: 2026-12-30 · Last verified: 2026-12-30
-- Prize pool / share: USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page)
-- Eligibility: Ages 19+, worldwide, individuals/teams/studios, free to enter; AI-generated series in any language with any AI tools; landscape 16:9 or 21:9, at least 1920px wide, no runtime limit, no burned-in subtitles; 9 listed genres, 13+ rating; previously released or awarded series allowed
-- How to join: Sign up and apply as a director with a portfolio link; after approval, upload a pilot episode plus series synopsis in Director Studio and opt in to the Awards before 2026-12-30 (timezone unknown)
-- Entry: https://studio.dobogo.app/awards/en/
-- Sources: https://studio.dobogo.app/awards/en/
-- Notes: AI required. Audience picks carry most weight each round; choosing exclusive release means taking down copies elsewhere. Real people, unlicensed music/characters, and excessively violent or explicit content are banned. Deadline 2026-12-30 23:59 Pacific Time per official FAQ (rechecked 2026-12-30, no extension).
-
 ### Fanqie Novel Writer Benefits 2026 (attendance, Spark Plan, quality awards)
 
-- Platform: Fanqie Novel · Type: incentive · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-30
+- Platform: Fanqie Novel · Type: incentive · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-31
 - Prize pool / share: not published (null)
 - Eligibility: Signed, exclusive, first-published original long-form web novels on Fanqie. Attendance award tiers depend on monthly valid update volume and listening/reading revenue share thresholds; see official rules.
 - How to join: No separate application for the 2026 benefits edition: qualifying signed works are paid automatically with monthly royalties, per the official announcement.
 - Entry: https://fanqienovel.com/writer/zone/article/7681617764179509273
 - Sources: https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37 · https://www.liezhe.com/fanqie-xiaoshuo/
-- Notes: Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null.
-
-### FlovaAI x HappyWan x Alibaba Cloud AI Video Contest
-
-- Platform: FlovaAI · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-30
-- Prize pool / share: USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each
-- Eligibility: Video at least 2 minutes, first published 2026-12-08 to 2026-12-31 23:59 PST on TikTok, Instagram Reels or X; all footage generated within Flova and at least 70% of runtime HappyWan via Flova Agent; FlovaAI x HappyWan logo watermark throughout, exact caption statement and #flovaai #happywan hashtags; keep video public at least 6 months
-- How to join: Publish the video, then submit via the official contest page by 2026-12-31 23:59 PST with platform username/link, 16:9 poster, Flova project link and account/contact email
-- Entry: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
-- Sources: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
-- Notes: Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page).
+- Notes: Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null. Rechecked 2026-12-31: official announcement still states the 2026 edition ends 2026-12-31 24:00; no 2027 extension found, so it stays active until the deadline passes.
 
 ### ReelFlix AI Series Competition
 
-- Platform: ReelFlix · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-30
+- Platform: ReelFlix · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-31
 - Prize pool / share: USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page)
 - Eligibility: 18+, worldwide where legal, solo or team (one named lead receives prize), up to 3 series per creator/team; original AI-made vertical drama, at least 20 clips of about 90 seconds (9:16, 720p+); main prizes require 40+ episodes, 60 ideal; English audio or English subtitles on every episode; series must not be a ReelFlix original or have won another competition
 - How to join: Submit free via the official entry form with one no-sign-in link (Drive/Dropbox/Vimeo/unlisted YouTube playlist) containing all clips, plus title/genre/language/summary and AI tools used; link must stay live until winners announced 2027-03-01; finalists 2027-02-15
 - Entry: https://reelflix.app/competition
 - Sources: https://reelflix.app/competition
-- Notes: AI required: generative AI must create the pictures (and voices/music if present); live-action series ineligible. Deadline timezone not stated on official page (unknown). Entrants keep ownership but grant ReelFlix free distribution/promotion rights.
+- Notes: AI required: generative AI must create the pictures (and voices/music if present); live-action series ineligible. Deadline timezone not stated on official page (unknown). Entrants keep ownership but grant ReelFlix free distribution/promotion rights. Rechecked 2026-12-31 on official page: entries still close 2026-12-31, no extension announced.
 
 ### Slapjam #4: Monthly AI Game Jam
 
-- Platform: itch.io / Slapjam · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-30
+- Platform: itch.io / Slapjam · Type: contest · Status: active · Deadline: 2026-12-31 · Last verified: 2026-12-31
 - Prize pool / share: USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) plus sponsor credits/memberships (official jam page)
 - Eligibility: Build a mobile-portrait browser game (aim 720x1280, touch controls) during the 48h window using AI tools; solo, teams and autonomous AI entrants welcome; theme revealed at start
 - How to join: Join on itch.io and upload an HTML5 .zip with index.html at top level ticked 'played in browser' before 2026-12-31 15:00 UTC; judging ends 2027-01-07
 - Entry: https://itch.io/jam/slapjam-ai-4
 - Sources: https://itch.io/jam/slapjam-ai-4
-- Notes: AI required. Runs 2026-12-29 15:00 UTC to 2026-12-31 15:00 UTC. Theme: "10 Seconds" (announced on official jam page).
+- Notes: AI required. Runs 2026-12-29 15:00 UTC to 2026-12-31 15:00 UTC. Theme: "10 Seconds" (announced on official jam page). Rechecked 2026-12-31 on official jam page: submissions still close 2026-12-31 15:00 UTC, no extension.
 
 ### OMNI International AI Film Festival TOKYO 2027
 
-- Platform: OMNI TOKYO · Type: contest · Status: active · Deadline: 2027-01-01 · Last verified: 2026-12-30
+- Platform: OMNI TOKYO · Type: contest · Status: active · Deadline: 2027-01-01 · Last verified: 2026-12-31
 - Prize pool / share: Over JPY 500,000 total: Best Short Film JPY 100,000, Best Animation JPY 100,000, Best Commercial JPY 50,000, Special/Jury Awards JPY 50,000 each (count unknown); multiple awards stack (official page)
 - Eligibility: Worldwide, professionals/amateurs any nationality, no age limit (under-18 needs guardian consent), free entry, unlimited entries (one category per film); work completed 2025-12-01 to 2027-01-01; Short/Animation 1-10 min, Commercial 30s; mp4/mov Full HD+; English subtitles required if dialogue/narration; previously published/awarded works allowed
 - How to join: Submit free via FilmFreeway before the deadline (2027-01-01 16:59 JST); festival 2027-01-16 in Tokyo
 - Entry: https://filmfreeway.com/omni-tokyo
 - Sources: https://omnitokyo.com/2027 · https://filmfreeway.com/omni-tokyo
-- Notes: AI works, including live-action+AI and 3D+AI hybrids. A Kling Award also exists (Kling-generated share at least 50% plus Kling UID); Special/Jury Awards including the Kling Award are JPY 50,000 each (official pages, rechecked 2026-12-30).
+- Notes: AI works, including live-action+AI and 3D+AI hybrids. A Kling Award also exists (Kling-generated share at least 50% plus Kling UID); Special/Jury Awards including the Kling Award are JPY 50,000 each (official pages, rechecked 2026-12-30). Rechecked 2026-12-31: official page still lists entry deadline 2027-01-01 16:59:59 JST, no extension.
 
 ### TapTap Maker Creator Incentive Phase 2
 
@@ -212,6 +196,15 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Sources: https://itch.io/jam/kamas-jam
 - Notes: AI-generated code/assets explicitly banned — listed for completeness, not an AI-creator route.
 
+### Hongguo AI Charity Short Drama Creation Contest
+
+- Platform: Hongguo Short Drama (红果短剧) / ByteDance Charity · Type: contest · Status: active · Deadline: 2027-01-10 · Last verified: 2026-12-31
+- Prize pool / share: CNY 2,000,000 cash total (official launch reports): stage-1 shortlist 20 works x CNY 50,000 guaranteed; stage-2 first prize CNY 500,000, second CNY 300,000, third CNY 100,000, excellence 2 x CNY 50,000 guaranteed amounts (breakdown per secondary summary of official rules); plus promotion resources
+- Eligibility: Individuals and teams, any background or profession; AI-made short drama on a public-welfare theme (e.g. elderly care, disability support, rural education, environment). Stage 1 sample reported as 10-20 minutes across at least 3 episodes; finalists extend to a full series of about 60 minutes (secondary summary of official rules).
+- How to join: Submit through the official Hongguo contest channel before the stage-1 deadline 2027-01-10 24:00 (reported); exact entry URL not found in sources read, so entryUrl is null - check the Hongguo app / official announcement for the submission entry.
+- Sources: https://news.bjd.com.cn/2026/12/25/12080910.shtml · https://tidux.ovoocx.workers.dev/articles/hongguo-ai-charity-short-drama-contest-2026
+- Notes: Launched 2026-12-23, hosted by Hongguo with ByteDance Charity support; CNY 2,000,000 cash and two stages (creative short / full drama) per Beijing Daily report of the launch. Stage dates, sample length and prize breakdown come from a secondary summary of the official rules; confirm on the official activity page before entering. Whether guaranteed amounts stack is unknown.
+
 ### RUN Snow Surprise Game Jam
 
 - Platform: RUN (run.world) · Type: contest · Status: active · Deadline: 2027-01-11 · Last verified: 2026-12-27
@@ -242,6 +235,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Sources: https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card
 - Notes: Jam page text says submissions close Jan 11 while itch metadata says Jan 12, 2027 4:59 AM (timezone unknown). AI policy not stated on the official page: unknown.
 
+### FlovaAI x HappyWan x Alibaba Cloud AI Video Contest
+
+- Platform: FlovaAI · Type: contest · Status: active · Deadline: 2027-01-14 · Last verified: 2026-12-31
+- Prize pool / share: USD 70,000 grand prize (requires 1,000,000 valid likes on a single platform; if awarded, no Viral Video Awards); otherwise up to 10 Viral Video Awards (200,000+ valid likes each, amounts not stated on the rules page) and 5 Creativity Awards (no like minimum, amounts not stated); first 1,000 eligible entrants get 1,000 Flova credits each
+- Eligibility: Video at least 2 minutes, first published 2026-12-08 to 2027-01-14 23:59 PST on TikTok, Instagram Reels or X; all footage generated within Flova and at least 70% of runtime HappyWan via Flova Agent; FlovaAI x HappyWan logo watermark throughout, exact caption statement and #flovaai #happywan hashtags; keep video public at least 6 months
+- How to join: Publish the video, then submit via the official contest page by 2027-01-14 23:59 PST with platform username/link, 16:9 poster, Flova project link and account/contact email
+- Entry: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
+- Sources: https://flova.tv/en/activity/flova-happywan-aliyun-video-creation/
+- Notes: Like-to-view ratio above 10% is ineligible; purchased likes/bots disqualify. Prizes in USD before taxes, paid within 30 business days after review ends and documents complete. Viral/Creativity award amounts unknown (not on rules page). Extended: official rules page rechecked 2026-12-31 now lists publication period and entry/engagement cutoff as 2027-01-14 23:59 PST (was 2026-12-31), verification 2027-01-18 to 22, provisional winners 2027-01-23 to 31.
+
 ### PicLumen x HappyWan AI Video Contest
 
 - Platform: PicLumen / HappyWan · Type: contest · Status: active · Deadline: 2027-01-14 · Last verified: 2026-12-22
@@ -261,6 +264,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: https://www.libtv.com/activity/83
 - Sources: https://www.libtv.com/activity/83
 - Notes: Official LibTV activity page (co-host) checked 2026-12-24; judging 2027-01-15 to 01-21, results 2027-01-21. Do not submit the same work on multiple platforms.
+
+### OpenArt x Kling Global Original Animation Challenge
+
+- Platform: OpenArt x Kling AI · Type: contest · Status: active · Deadline: 2027-01-14 · Last verified: 2026-12-31
+- Prize pool / share: USD 28,000 cash across 16 awards (official OpenArt post): Grand Jury Prize USD 5,000, 6 genre winners USD 2,000 each, 6 genre runners-up USD 1,000 each, 3 Artistic Achievement Awards sharing USD 5,000 (breakdown per secondary summary)
+- Eligibility: Original animated pilot, trailer or proof of concept, 45 seconds to 3 minutes, made with Kling 4.5 Preview on OpenArt; own characters and story, any animation style; open globally per official post (age/region limits unknown).
+- How to join: Create the work with Kling 4.5 Preview on OpenArt and submit via the official challenge form linked from OpenArt's announcement by 2027-01-14 23:59 Pacific Time.
+- Entry: https://x.com/openart_ai/status/2138275761228587182
+- Sources: https://x.com/openart_ai/status/2138275761228587182 · https://vidfare.com/ai-video-contests
+- Notes: Official OpenArt X post 2026-12-30 confirms USD 28,000, 16 cash awards, 45s-3min format and 2027-01-14 23:59 PT deadline. Per-award breakdown from secondary summaries; full rules page URL not verified, so entryUrl points to the official announcement.
 
 ### Fanqie Novel 'Wanxiang Xinzhang' Program Phase 2
 
@@ -438,6 +451,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Sources: https://taptap.cn/moment/882697398101477603
 - Notes: AI-generated works are explicitly excluded by the official rules.
 
+### Douyin AI Drama 'Wanxiang Plan' Innovation Contest
+
+- Platform: Douyin Group Short Drama Copyright Center / Hongguo · Type: contest · Status: active · Deadline: 2027-02-28 · Last verified: 2026-12-31
+- Prize pool / share: Shortlist about 40 works x CNY 20,000; ultimate awards CNY 500,000 x1, CNY 200,000 x2, CNY 100,000 x3 (CNY 1,200,000 ultimate cash per secondary listing); shortlist and one ultimate award stack, so one series can receive up to CNY 520,000 on top of regular revenue share, plus up to CNY 500,000 in promotion resources (secondary reports)
+- Eligibility: Original AI drama in six themes (history/culture, mystery/myth, sci-fi imagination, suspense, realistic growth, professions); format limited to photorealistic dialogue drama or 2D/3D animated comic drama; total runtime at least 30 minutes; series season 1 only; must first launch on the Hongguo app between 2026-12-25 and 2027-02-28, no later than on any other platform.
+- How to join: Publish/launch the work on Hongguo during the contest window per the official announcement (WeChat article linked as entryUrl); selection in two rounds in January and February 2027 (secondary reports).
+- Entry: https://mp.weixin.qq.com/s/w2lPq29gFYkrhalnbUtjyg
+- Sources: https://mp.weixin.qq.com/s/w2lPq29gFYkrhalnbUtjyg · https://ishejishi.com/competition/comp-film/wanxiang-ai-drama.html · https://duan.cn/story/8674fc13-95e6-4650-8870-b9372d853569
+- Notes: Official announcement is the linked WeChat article (fetch blocked 2026-12-31, so details are from secondary reports dated 2026-12-28 to 30, which agree on dates, formats and the CNY 20,000 shortlist / CNY 500,000 top award). Total pool is not stated consistently in sources read, so no total is claimed.
+
 ### EU-China Film Festival AI Cinema & Future Storytelling Section 2027
 
 - Platform: EU-China Film Festival · Type: contest · Status: active · Deadline: 2027-03-15 · Last verified: 2026-12-30
@@ -457,6 +480,15 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - Entry: http://mcoss.gz-cmc.cn/cos-h5/index.html#/collects/index?activityId=6a27be10e4b01273dccf5c3c
 - Sources: https://news.dayoo.com/gzrbrmt/202612/23/170614_55036268.htm
 - Notes: AIGC explicitly encouraged; AI-generated shots must carry an "AI生成" watermark label.
+
+### WeChat Channels Native Short Drama Incentive 2027 Q1
+
+- Platform: WeChat Channels (微信视频号) · Type: incentive · Status: active · Deadline: 2027-03-31 · Last verified: 2026-12-31
+- Prize pool / share: Cash incentives, no fixed pool published: hit dramas over 100M plays can receive up to CNY 5,000,000 extra per series; quality dramas in the 'Kan Yi Kan' short-drama surface up to 120% of revenue and qualifying serialised series about 3x average revenue (secondary reports of the official plan); exact rates/guarantees unknown
+- Eligibility: Series listed through the WeChat Channels native short-drama pipeline with normal review status during 2027-01-01 to 2027-03-31; watch-time incentive reported to require at least 60 minutes total runtime and basic quality (complete plot, recognisable characters, polished production); homogeneous/impersonation/flawed works excluded (secondary reports).
+- How to join: List the series via the Channels native short-drama pipeline; eligible series are picked up for watch-time, serialised-series and hit incentives during the quarter. Exact application steps not in sources read (unknown).
+- Sources: http://jjckb.xinhuanet.com/20261228/19741bc98e574a1fa46515bdc10179f7/c.html · https://duan.cn/items/ocw90tg73wkhmgfp0mf4g376m
+- Notes: Announced 2026-12-28, applies 2027-01-01 to 2027-03-31, per Xinhua Economic Reference report quoting WeChat's official plan; 120%/3x figures from a secondary summary. Entry URL not found, so entryUrl is null.
 
 ### bilibili Creation Incentive Program
 
@@ -633,6 +665,16 @@ Creator money is scattered: a contest here, a revenue-share threshold there, a b
 - How to join: In the Kuaishou app, search AI全民创作季 (AI National Creation Season) and submit before 2026-12-27; director-program signing is by selection, its own deadline is unknown
 - Sources: https://www.ithome.com/1/043/931.htm
 - Notes: Launched 2026-12-17 per IT Home reporting; official entry is in-app only, so entryUrl is null and figures are as reported, not confirmed on a public official rules page. Submission closed 2026-12-27; no extension found as of 2026-12-28.
+
+### Dobogo AI Series Awards 2027
+
+- Platform: Dobogo · Type: contest · Status: ended · Deadline: 2026-12-30 · Last verified: 2026-12-31
+- Prize pool / share: USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page)
+- Eligibility: Ages 19+, worldwide, individuals/teams/studios, free to enter; AI-generated series in any language with any AI tools; landscape 16:9 or 21:9, at least 1920px wide, no runtime limit, no burned-in subtitles; 9 listed genres, 13+ rating; previously released or awarded series allowed
+- How to join: Sign up and apply as a director with a portfolio link; after approval, upload a pilot episode plus series synopsis in Director Studio and opt in to the Awards before 2026-12-30 (timezone unknown)
+- Entry: https://studio.dobogo.app/awards/en/
+- Sources: https://studio.dobogo.app/awards/en/
+- Notes: AI required. Audience picks carry most weight each round; choosing exclusive release means taking down copies elsewhere. Real people, unlicensed music/characters, and excessively violent or explicit content are banned. Deadline 2026-12-30 23:59 Pacific Time per official FAQ (rechecked 2026-12-30, no extension). Marked ended 2026-12-31: deadline 2026-12-30 23:59 Pacific has passed and no extension was found on the official page.
 
 ### 2026 Baidu Creator Contest
 
