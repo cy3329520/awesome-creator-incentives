@@ -20,9 +20,6 @@ English: [README.md](README.md)
 <!-- programs-table:start -->
 | 计划 | 平台 | 类型 | 状态 | 截止 | 奖金池/分成 | 来源 |
 |---|---|---|---|---|---|---|
-| [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | active | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
-| [ReelFlix AI 竖屏短剧大赛](https://reelflix.app/competition) | ReelFlix | contest | active | 2026-12-31 | USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page) | [1](https://reelflix.app/competition) |
-| [Slapjam #4 AI 游戏 Jam（48 小时）](https://itch.io/jam/slapjam-ai-4) | itch.io / Slapjam | contest | active | 2026-12-31 | USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) plus sponsor credits/memberships (official jam page) | [1](https://itch.io/jam/slapjam-ai-4) |
 | [OMNI 东京国际 AI 电影节 2027](https://filmfreeway.com/omni-tokyo) | OMNI TOKYO | contest | active | 2027-01-01 | Over JPY 500,000 total: Best Short Film JPY 100,000, Best Animation JPY 100,000, Best Commercial JPY 50,000, Special/Jury Awards JPY 50,000 each (count unknown); multiple awards stack (official page) | [1](https://omnitokyo.com/2027) [2](https://filmfreeway.com/omni-tokyo) |
 | [TapTap 制造创作者激励计划第二期](https://taptap.cn/moment/882690602838264477) | TapTap | incentive | active | 2027-01-03 | Per post: CNY 5 base (Xiaohongshu 1,000+ impressions / Douyin 1,000+ plays / Bilibili 500+ plays) plus CNY 0.3 per valid like/favorite; cap CNY 1,000 per post, CNY 5,000 per person per phase, pre-tax (official post) | [1](https://taptap.cn/moment/882690602838264477) |
 | [The Sandbox 游戏开发大赛](https://itch.io/jam/thesandbox-steal-a-game-jam) | The Sandbox / itch.io | contest | active | 2027-01-04 | USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion | [1](https://itch.io/jam/thesandbox-steal-a-game-jam) |
@@ -51,16 +48,20 @@ English: [README.md](README.md)
 | [原神 7.3 版本攻略征集](https://www.hoyolab.com/contribution/450) | HoYoverse / HoYoLAB | contest | active | 2027-01-24 | Gold 5 winners (6,000 Primogems + USD 600), Silver 10 (2,000 + USD 300), Bronze 20 (1,000 + USD 200), Excellence (200 Primogems at 10+ likes) | [1](https://www.hoyolab.com/contribution/450) |
 | [异环 V1.6 同人创作活动](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) | Perfect World / NTE (异环) | contest | active | 2027-01-24 | Up to USD 1,000 cash plus 6,480 in-game currency (Annulith) for top entries; full tier breakdown unknown (official page image) | [1](https://nte.perfectworld.com/en/article/news/gamenews/20261216/265622.html) |
 | 原神 Miliastra Wonderland 灵感激励计划（7.3 版本） | HoYoverse / Genshin Impact | incentive | active | 2027-01-26 | — | [1](https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329) [2](https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/) [3](https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71) |
+| [STORY LEAGUE 2026-27 AI 视频大赛](https://storyleague.co.kr/contest/main) | STORY LEAGUE (TNJ International) | contest | active | 2027-01-30 | KRW 4,000,000 total across up to 4 teams, no duplicate wins: Grand Prize KRW 2,000,000, Best Story KRW 1,000,000, New Voice KRW 500,000, Best Scene KRW 500,000 (official page); some categories may be withheld. | [1](https://storyleague.co.kr/contest/main) [2](https://trendatai.com/en/story-league-ai-video-contest-en) |
 | [Petit Planet 创作者激励计划（S1 季节创作活动）](https://planet.hoyoverse.com/m/en-us/news/167638) | HoYoverse / Petit Planet | incentive | active | 2027-01-31 | USD 30,000 total cash pool (USD 10,000 per track: long-form video, short-form video, image posts) plus in-game Lucasprouts milestone rewards | [1](https://planet.hoyoverse.com/m/en-us/news/167638) [2](https://petitplanethq.com/seasonal-creation-event/) |
 | [Tripothon S1.5 游戏 Jam：Chapter Zero（Tripo AI）](https://studio.tripo3d.ai/event/gamejam-2027) | Tripo AI / itch.io | contest | active | 2027-01-31 | Up to USD 74,200 cash: Global Champion $10,000 / Runner-up $8,000 / Third $5,000; four tracks each $2,000/$1,800/$1,500; Outstanding Game $1,000 x up to 20; eight special awards $1,000-$2,000 (official itch.io jam page) | [1](https://itch.io/jam/tripo-game-jam-chapter-zero) |
 | [首届「飞兔兔杯」AI 短剧创作扶持计划](https://ss.feitoto.com) | China Youth Daily / Feitoto | contest | active | 2027-01-31 | CNY 1,000,000 cash: 35 unit-recommended works x CNY 25,000 plus 1 committee special recommendation CNY 125,000 (pre-tax), plus compute support and certificates | [1](https://ss.feitoto.com) [2](https://qmzhengji.com/2665.html) |
 | [第五届科幻星球大赛](https://sfpaward.com) | Sci-Fi Planet Award / 2027 China Sci-Fi Convention | contest | active | 2027-01-31 | CNY 6,650,000 total support funds: sci-fi technology CNY 3,000,000, literature CNY 2,000,000, IP (game/film/theme creation) CNY 1,650,000; single project up to CNY 1,000,000 (official site) | [1](https://sfpaward.com) [2](http://bj.people.com.cn/n2/2026/1221/c349239-41785219.html) |
 | [Slapjam 第5期月度AI游戏Jam（2027年1月）](https://itch.io/jam/slapjam-ai-5) | itch.io / Slapjam | contest | active | 2027-01-31 | USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) (official jam page) | [1](https://itch.io/jam/slapjam-ai-5) |
 | [TapTap × 鸣潮4.0版本创作激励](https://taptap.cn/moment/882697398101477603) | TapTap | incentive | active | 2027-02-01 | TOP1-3: CNY 500 + 3000 Astrite + keyboard; TOP4-6: CNY 300 + 2000 Astrite + acrylic stand; TOP7-10: CNY 200 + 1000 Astrite + badge; excellence awards CNY 100 + badge (count unknown); cash paid pre-tax via TapTap creator center within 60 working days after info collection (official activity post) | [1](https://taptap.cn/moment/882697398101477603) |
+| [“数生光影”数智AI短剧大赛](https://gasdc.gzdex.com.cn/) | Guiyang Big Data Exchange | contest | active | 2027-02-27 | CNY 340,000 total across 16 awards: first prize CNY 100,000 x1, second CNY 50,000 x2, third CNY 30,000 x3, excellence CNY 5,000 x10 (organizer release via Sina Finance). | [1](https://finance.sina.com.cn/wm/2026-12-09/doc-inkcppki2766491.shtml) [2](https://gasdc.gzdex.com.cn/) |
 | [抖音 AI 剧万象计划创新大赛](https://mp.weixin.qq.com/s/w2lPq29gFYkrhalnbUtjyg) | Douyin Group Short Drama Copyright Center / Hongguo | contest | active | 2027-02-28 | Shortlist about 40 works x CNY 20,000; ultimate awards CNY 500,000 x1, CNY 200,000 x2, CNY 100,000 x3 (CNY 1,200,000 ultimate cash per secondary listing); shortlist and one ultimate award stack, so one series can receive up to CNY 520,000 on top of regular revenue share, plus up to CNY 500,000 in promotion resources (secondary reports) | [1](https://mp.weixin.qq.com/s/w2lPq29gFYkrhalnbUtjyg) [2](https://ishejishi.com/competition/comp-film/wanxiang-ai-drama.html) [3](https://duan.cn/story/8674fc13-95e6-4650-8870-b9372d853569) |
 | [中欧电影节 AI影像与未来叙事单元 2027](https://eucnff.com/ai-cinema/call-for-entries-en) | EU-China Film Festival | contest | active | 2027-03-15 | EUR 18,000 cash: 18 winning places x EUR 1,000 (9 awards - 4 category + 5 professional - each with one China-produced and one international winner); 8 Industry Innovation Awards carry no cash prize (official call page) | [1](https://eucnff.com/ai-cinema/call-for-entries-en) |
 | [第三届「GuangzhouWow杯」短剧大赛](http://mcoss.gz-cmc.cn/cos-h5/index.html#/collects/index?activityId=6a27be10e4b01273dccf5c3c) | Guangzhou Daily International Communication Center | contest | active | 2027-03-31 | Finished-film awards CNY 30,000 total (1st CNY 10,000 x1, 2nd CNY 3,000 x2, 3rd CNY 1,000 x6, popularity CNY 500 x10) plus a CNY 150,000 incubation fund awarded via screening/interview (official announcement) | [1](https://news.dayoo.com/gzrbrmt/202612/23/170614_55036268.htm) |
 | 微信视频号原生短剧激励（2027 年第一季度） | WeChat Channels (微信视频号) | incentive | active | 2027-03-31 | Cash incentives, no fixed pool published: hit dramas over 100M plays can receive up to CNY 5,000,000 extra per series; quality dramas in the 'Kan Yi Kan' short-drama surface up to 120% of revenue and qualifying serialised series about 3x average revenue (secondary reports of the official plan); exact rates/guarantees unknown | [1](http://jjckb.xinhuanet.com/20261228/19741bc98e574a1fa46515bdc10179f7/c.html) [2](https://duan.cn/items/ocw90tg73wkhmgfp0mf4g376m) |
+| [2026-2027紫金奖·AIGC创意大赛](https://hd3.jstv.com/zijinaigc/) | Jiangsu Broadcasting / Douyin Group | contest | active | 2027-03-31 | CNY 1,000,000 hackathon special grand prize (1 winner) plus CNY 50,000 hackathon finalist awards; AI video gold/silver/bronze CNY 50,000/30,000/10,000; AI short-drama single awards CNY 50,000 each across 6 categories (official site). Single total pool figure not published (unknown). | [1](https://hd3.jstv.com/zijinaigc/) |
+| [Runway AI 电影节 2027](https://aif.runway.com/) | Runway | contest | active | 2027-04-05 | Film track USD 127,000 cash: Grand Prix USD 50,000 + 1,000,000 Runway credits, Gold USD 25,000 + 500,000 credits, Silver USD 10,000 + 500,000 credits, Honoree 2 x USD 5,000, Merit 5 x USD 1,000, each with credits (official site). | [1](https://aif.runway.com/) |
 | [哔哩哔哩创作激励计划](https://www.bilibili.com/opus/1198858284376784900) | bilibili | incentive | active | — | — | [1](https://www.bilibili.com/opus/1198858284376784900) [2](https://www.bilibili.com/opus/77399369418311052) |
 | [CrazyGames 开发者分成](https://developer.crazygames.com) | CrazyGames | revenue-share | active | — | — | [1](https://manalens.dev/stores/crazygames) [2](https://files.crazygames.com/documents/developer_terms_20230414.pdf) |
 | [Exa 开源维护者扶持计划](https://exa.ai/oss) | Exa | grant | active | — | USD 200,000 cash grants + USD 1,000,000 Exa credits total pool; selected projects up to USD 1,000/month cash (select projects only) plus USD 50-10,000/month in Exa credits, resetting monthly (official page) | [1](https://exa.ai/blog/exa-for-open-source) [2](https://exa.ai/oss) |
@@ -80,71 +81,44 @@ English: [README.md](README.md)
 | [BiFu AI 创意视频大赛第二季](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) | BiFu | contest | ended | 2026-12-26 | 54,654 USDT dual pools: Reach pool 32,666 USDT / 131 prizes (top 6,666), Content pool 21,988 USDT / 14 prizes (CEO's Pick 8,888, first place 3,000); part of an 8-season USD 500,000 total pool | [1](https://bifu.co/blog/bifu-ai-video-contest-season-2-guest-judges-blind-judging) [2](https://www.prnewswire.com/apac/news-releases/bifu-ai-creative-video-contest-season-1-concludes-successfully-as-season-2-launches-with-over-54-000-usd-in-dual-prize-pools-continuing-the-500-000-total-prize-pool-302964546.html) |
 | 快手 AI 新星导演计划 | Kuaishou | incentive | ended | 2026-12-27 | Signed directors: combined income up to CNY 500,000/month claimed, collection ad revenue share up to 95%, monthly guarantee tiers CNY 1,000 / 3,000; entry via AI National Creation Season phase 2 (CNY 2,000,000 cash + compute credits + traffic pool) | [1](https://www.ithome.com/1/043/931.htm) |
 | [Dobogó AI 短剧大赛 2027](https://studio.dobogo.app/awards/en/) | Dobogo | contest | ended | 2026-12-30 | USD 30,000 cash across 6 teams: Grand $15,000, 2nd $6,000, 3rd $3,000, Special Awards 3 x $2,000 (criteria TBA); 30 semifinalists get an official Dobogo release with series revenue and subtitles in 20+ languages (official page) | [1](https://studio.dobogo.app/awards/en/) |
+| [番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）](https://fanqienovel.com/writer/zone/article/7681617764179509273) | Fanqie Novel | incentive | ended | 2026-12-31 | — | [1](https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37) [2](https://www.liezhe.com/fanqie-xiaoshuo/) |
+| [ReelFlix AI 竖屏短剧大赛](https://reelflix.app/competition) | ReelFlix | contest | ended | 2026-12-31 | USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page) | [1](https://reelflix.app/competition) |
+| [Slapjam #4 AI 游戏 Jam（48 小时）](https://itch.io/jam/slapjam-ai-4) | itch.io / Slapjam | contest | ended | 2026-12-31 | USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) plus sponsor credits/memberships (official jam page) | [1](https://itch.io/jam/slapjam-ai-4) |
 | 2026 百度创作者大赛 | Baidu / Baijiahao | contest | ended | — | CNY 300,000 cash prize pool; single award up to CNY 50,000 | [1](https://news.sina.cn/sx/2026-04-28/detail-inhvxtrc2320004.d.html) |
 <!-- programs-table:end -->
 
 ## 详情
 
 <!-- programs-sections:start -->
-### 番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）
-
-- 平台：Fanqie Novel · 类型：incentive · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-31
-- 奖金池/分成：未公布（null）
-- 资格门槛：Signed, exclusive, first-published original long-form web novels on Fanqie. Attendance award tiers depend on monthly valid update volume and listening/reading revenue share thresholds; see official rules.
-- 参与方式：No separate application for the 2026 benefits edition: qualifying signed works are paid automatically with monthly royalties, per the official announcement.
-- 官方入口：https://fanqienovel.com/writer/zone/article/7681617764179509273
-- 来源：https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37 · https://www.liezhe.com/fanqie-xiaoshuo/
-- 备注：Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null. Rechecked 2026-12-31: official announcement still states the 2026 edition ends 2026-12-31 24:00; no 2027 extension found, so it stays active until the deadline passes.
-
-### ReelFlix AI 竖屏短剧大赛
-
-- 平台：ReelFlix · 类型：contest · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-31
-- 奖金池/分成：USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page)
-- 资格门槛：18+, worldwide where legal, solo or team (one named lead receives prize), up to 3 series per creator/team; original AI-made vertical drama, at least 20 clips of about 90 seconds (9:16, 720p+); main prizes require 40+ episodes, 60 ideal; English audio or English subtitles on every episode; series must not be a ReelFlix original or have won another competition
-- 参与方式：Submit free via the official entry form with one no-sign-in link (Drive/Dropbox/Vimeo/unlisted YouTube playlist) containing all clips, plus title/genre/language/summary and AI tools used; link must stay live until winners announced 2027-03-01; finalists 2027-02-15
-- 官方入口：https://reelflix.app/competition
-- 来源：https://reelflix.app/competition
-- 备注：AI required: generative AI must create the pictures (and voices/music if present); live-action series ineligible. Deadline timezone not stated on official page (unknown). Entrants keep ownership but grant ReelFlix free distribution/promotion rights. Rechecked 2026-12-31 on official page: entries still close 2026-12-31, no extension announced.
-
-### Slapjam #4 AI 游戏 Jam（48 小时）
-
-- 平台：itch.io / Slapjam · 类型：contest · 状态：active · 截止：2026-12-31 · 最后核实：2026-12-31
-- 奖金池/分成：USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) plus sponsor credits/memberships (official jam page)
-- 资格门槛：Build a mobile-portrait browser game (aim 720x1280, touch controls) during the 48h window using AI tools; solo, teams and autonomous AI entrants welcome; theme revealed at start
-- 参与方式：Join on itch.io and upload an HTML5 .zip with index.html at top level ticked 'played in browser' before 2026-12-31 15:00 UTC; judging ends 2027-01-07
-- 官方入口：https://itch.io/jam/slapjam-ai-4
-- 来源：https://itch.io/jam/slapjam-ai-4
-- 备注：AI required. Runs 2026-12-29 15:00 UTC to 2026-12-31 15:00 UTC. Theme: "10 Seconds" (announced on official jam page). Rechecked 2026-12-31 on official jam page: submissions still close 2026-12-31 15:00 UTC, no extension.
-
 ### OMNI 东京国际 AI 电影节 2027
 
-- 平台：OMNI TOKYO · 类型：contest · 状态：active · 截止：2027-01-01 · 最后核实：2026-12-31
+- 平台：OMNI TOKYO · 类型：contest · 状态：active · 截止：2027-01-01 · 最后核实：2027-01-01
 - 奖金池/分成：Over JPY 500,000 total: Best Short Film JPY 100,000, Best Animation JPY 100,000, Best Commercial JPY 50,000, Special/Jury Awards JPY 50,000 each (count unknown); multiple awards stack (official page)
 - 资格门槛：Worldwide, professionals/amateurs any nationality, no age limit (under-18 needs guardian consent), free entry, unlimited entries (one category per film); work completed 2025-12-01 to 2027-01-01; Short/Animation 1-10 min, Commercial 30s; mp4/mov Full HD+; English subtitles required if dialogue/narration; previously published/awarded works allowed
 - 参与方式：Submit free via FilmFreeway before the deadline (2027-01-01 16:59 JST); festival 2027-01-16 in Tokyo
 - 官方入口：https://filmfreeway.com/omni-tokyo
 - 来源：https://omnitokyo.com/2027 · https://filmfreeway.com/omni-tokyo
-- 备注：AI works, including live-action+AI and 3D+AI hybrids. A Kling Award also exists (Kling-generated share at least 50% plus Kling UID); Special/Jury Awards including the Kling Award are JPY 50,000 each (official pages, rechecked 2026-12-30). Rechecked 2026-12-31: official page still lists entry deadline 2027-01-01 16:59:59 JST, no extension.
+- 备注：AI works, including live-action+AI and 3D+AI hybrids. A Kling Award also exists (Kling-generated share at least 50% plus Kling UID); Special/Jury Awards including the Kling Award are JPY 50,000 each (official pages, rechecked 2026-12-30). Rechecked 2026-12-31: official page still lists entry deadline 2027-01-01 16:59:59 JST, no extension. Rechecked 2027-01-01: official pages still list entry deadline 2027-01-01 16:59:59 JST, no extension; still active on deadline day.
 
 ### TapTap 制造创作者激励计划第二期
 
-- 平台：TapTap · 类型：incentive · 状态：active · 截止：2027-01-03 · 最后核实：2026-12-25
+- 平台：TapTap · 类型：incentive · 状态：active · 截止：2027-01-03 · 最后核实：2027-01-01
 - 奖金池/分成：Per post: CNY 5 base (Xiaohongshu 1,000+ impressions / Douyin 1,000+ plays / Bilibili 500+ plays) plus CNY 0.3 per valid like/favorite; cap CNY 1,000 per post, CNY 5,000 per person per phase, pre-tax (official post)
 - 资格门槛：All TapTap users; original game recommendation or TapTap Maker tutorial with real gameplay/dev footage; Alipay bound matching real-name; AI-use rule not stated (unknown)
 - 参与方式：Post on Xiaohongshu/Douyin/Bilibili with #TapTap制造创作者激励计划, then submit a data screenshot via the official activity page before Jan 3, 2027 23:59
 - 官方入口：https://taptap.cn/moment/882690602838264477
 - 来源：https://taptap.cn/moment/882690602838264477
-- 备注：Content window 2026-12-18 to 2027-01-03; posts must stay up 365 days.
+- 备注：Content window 2026-12-18 to 2027-01-03; posts must stay up 365 days. Rechecked 2027-01-01: official post still shows the phase-2 window ending Jan 3, 2027.
 
 ### The Sandbox 游戏开发大赛
 
-- 平台：The Sandbox / itch.io · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-22
+- 平台：The Sandbox / itch.io · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2027-01-01
 - 奖金池/分成：USD 20,000 total: USD 10,000 cash (1st $3,000 / 2nd $2,000 / 3rd $1,500 / 4th $1,000 / 5th $750 / 5x $250 special awards / 5x $100 honorable mentions) plus USD 10,000 partner rewards and game promotion
 - 资格门槛：Games must be built and published with The Sandbox Studio; original work or approved partner IP
 - 参与方式：Build a game in The Sandbox Studio on the theme 'Steal a...' and submit via the itch.io jam page before 2027-01-04; external judging 2027-01-04 to 2027-01-18
 - 官方入口：https://itch.io/jam/thesandbox-steal-a-game-jam
 - 来源：https://itch.io/jam/thesandbox-steal-a-game-jam
-- 备注：Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown confirmed on the official page 2026-12-22; winner announcement date reports conflict, marked unknown.
+- 备注：Official itch.io jam page hosted by The Sandbox for the public launch of The Sandbox Studio; per-place cash breakdown confirmed on the official page 2026-12-22; winner announcement date reports conflict, marked unknown. Rechecked 2027-01-01: official jam page still lists submissions close 4 January 2027.
 
 ### Focaccai AI 浏览器游戏 Jam 第 6 届
 
@@ -158,23 +132,23 @@ English: [README.md](README.md)
 
 ### EdenSpark 游戏 Jam 第 5 届 — Miracles
 
-- 平台：EdenSpark (Gaijin) · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2026-12-24
+- 平台：EdenSpark (Gaijin) · 类型：contest · 状态：active · 截止：2027-01-04 · 最后核实：2027-01-01
 - 奖金池/分成：USD 5,000 for this jam, part of a USD 250,000 monthly-jam program (official EdenSpark gamejam page); per-place split not published on page read
 - 资格门槛：Solo developers and small teams; game must be created with EdenSpark during the jam, follow theme 'Miracles', and be published on EdenSpark and itch.io; must join official Discord or Telegram
 - 参与方式：Register on EdenSpark, join an official channel, accept contest rules and submit during the jam window (2026-12-01 to 2027-01-04)
 - 官方入口：https://edenspark.io/en/gamejam
 - 来源：https://edenspark.io/en/gamejam
-- 备注：Official EdenSpark gamejam page checked 2026-12-24; jam #5 listed Live with deadline 2027-01-04. Third-party assets allowed with rights.
+- 备注：Official EdenSpark gamejam page checked 2026-12-24; jam #5 listed Live with deadline 2027-01-04. Third-party assets allowed with rights. Rechecked 2027-01-01: official page lists Jam #5 Live, deadline 04 January 2027.
 
 ### Higgsfield Arena Zero 创作大赛
 
-- 平台：Higgsfield · 类型：contest · 状态：active · 截止：2027-01-06 · 最后核实：2026-12-25
+- 平台：Higgsfield · 类型：contest · 状态：active · 截止：2027-01-06 · 最后核实：2027-01-01
 - 奖金池/分成：USD 50,000 cash to one Grand Prix winner plus a Road to Originals grant in credits; 3 Finalists and 12 Honorable Mentions share credits (official blog)
 - 资格门槛：Worldwide, 18+, Higgsfield account (free plan OK); solo or team up to 4; US-sanctioned/prohibited countries excluded (list unknown), Higgsfield insiders excluded
 - 参与方式：Create a 5-15 min original episode in the Arena Zero world inside a Higgsfield Contest Project (all AI generation in-project during Dec 23-Jan 6), post the full episode on YouTube and Instagram, submit links by Jan 6, 2027 22:00 UTC; submissions open Dec 30
 - 官方入口：https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original
 - 来源：https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original
-- 备注：AI generation required and must happen inside the platform project; landscape 16:9/21:9 only, vertical not accepted; non-English works need English subtitles.
+- 备注：AI generation required and must happen inside the platform project; landscape 16:9/21:9 only, vertical not accepted; non-English works need English subtitles. Rechecked 2027-01-01: official blog still lists submissions close January 6, 2027 22:00 UTC.
 
 ### Chroma Awards 第二季（AI 影视创作大赛）
 
@@ -391,6 +365,16 @@ English: [README.md](README.md)
 - 来源：https://act.hoyoverse.com/miliastra_wonderland/agreement?id=157329 · https://gamesandchill.com/en/news/genshin-impact-7-3-opens-miliastra-wonderland-creator-earnings-program/ · https://gwisted.com/news/genshin-impact-version-7-3-launches-miliastra-wonderland-creator-incentive-program-96d8d3818cfb4bcbbf5f0f0a907cce71
 - 备注：Official announcement detail URL unknown (null); dates/eligibility from secondary summaries, ticket cash-out rate and total pool not stated in sources found, so prizePool is null. Verify in the in-game Creator Center before investing production time.
 
+### STORY LEAGUE 2026-27 AI 视频大赛
+
+- 平台：STORY LEAGUE (TNJ International) · 类型：contest · 状态：active · 截止：2027-01-30 · 最后核实：2027-01-01
+- 奖金池/分成：KRW 4,000,000 total across up to 4 teams, no duplicate wins: Grand Prize KRW 2,000,000, Best Story KRW 1,000,000, New Voice KRW 500,000, Best Scene KRW 500,000 (official page); some categories may be withheld.
+- 资格门槛：Original-story AI trailer up to 2 minutes; generative AI use required in part or in full, any tool/platform, live-action mixing allowed; submitted work must be unpublished before entry. Age/nationality limits not stated on the official page read (unknown).
+- 参与方式：Submit via the official contest site during 2026-11-30 to 2027-01-30 (23:59 KST per secondary summary). Theme: the story you want to tell, as a trailer.
+- 官方入口：https://storyleague.co.kr/contest/main
+- 来源：https://storyleague.co.kr/contest/main · https://trendatai.com/en/story-league-ai-video-contest-en
+- 备注：Official Korean contest page checked 2027-01-01: entry window 2026.11.30-2027.01.30, total prize KRW 4,000,000. Winners announced March 2027 per secondary summary. All entrants receive a 30-day GomEasyPass plus 50 credits (official page).
+
 ### Petit Planet 创作者激励计划（S1 季节创作活动）
 
 - 平台：HoYoverse / Petit Planet · 类型：incentive · 状态：active · 截止：2027-01-31 · 最后核实：2026-12-17
@@ -451,6 +435,16 @@ English: [README.md](README.md)
 - 来源：https://taptap.cn/moment/882697398101477603
 - 备注：AI-generated works are explicitly excluded by the official rules.
 
+### “数生光影”数智AI短剧大赛
+
+- 平台：Guiyang Big Data Exchange · 类型：contest · 状态：active · 截止：2027-02-27 · 最后核实：2027-01-01
+- 奖金池/分成：CNY 340,000 total across 16 awards: first prize CNY 100,000 x1, second CNY 50,000 x2, third CNY 30,000 x3, excellence CNY 5,000 x10 (organizer release via Sina Finance).
+- 资格门槛：Individuals, teams and institutions; AI short dramas around Guizhou themes (cultural roots, era, Guizhou landscape); creation tools unrestricted, own material allowed with clear rights.
+- 参与方式：Register and submit via the official contest site; both registration and work submission open until 2027-02-27.
+- 官方入口：https://gasdc.gzdex.com.cn/
+- 来源：https://finance.sina.com.cn/wm/2026-12-09/doc-inkcppki2766491.shtml · https://gasdc.gzdex.com.cn/
+- 备注：Official contest site returned 502 on fetch 2027-01-01; details from Sina Finance republishing the Guiyang Big Data Exchange release (2026-12-09). Awards ceremony planned end of March 2027. Entry fee not stated in source read (unknown).
+
 ### 抖音 AI 剧万象计划创新大赛
 
 - 平台：Douyin Group Short Drama Copyright Center / Hongguo · 类型：contest · 状态：active · 截止：2027-02-28 · 最后核实：2026-12-31
@@ -489,6 +483,26 @@ English: [README.md](README.md)
 - 参与方式：List the series via the Channels native short-drama pipeline; eligible series are picked up for watch-time, serialised-series and hit incentives during the quarter. Exact application steps not in sources read (unknown).
 - 来源：http://jjckb.xinhuanet.com/20261228/19741bc98e574a1fa46515bdc10179f7/c.html · https://duan.cn/items/ocw90tg73wkhmgfp0mf4g376m
 - 备注：Announced 2026-12-28, applies 2027-01-01 to 2027-03-31, per Xinhua Economic Reference report quoting WeChat's official plan; 120%/3x figures from a secondary summary. Entry URL not found, so entryUrl is null.
+
+### 2026-2027紫金奖·AIGC创意大赛
+
+- 平台：Jiangsu Broadcasting / Douyin Group · 类型：contest · 状态：active · 截止：2027-03-31 · 最后核实：2027-01-01
+- 奖金池/分成：CNY 1,000,000 hackathon special grand prize (1 winner) plus CNY 50,000 hackathon finalist awards; AI video gold/silver/bronze CNY 50,000/30,000/10,000; AI short-drama single awards CNY 50,000 each across 6 categories (official site). Single total pool figure not published (unknown).
+- 资格门槛：Global creators. Contest track open to all AIGC creators in public, university and professional groups; collection track is for already-aired AI short dramas with a filing number (备案号). Works created after 2026-01-01.
+- 参与方式：Register and submit online via the official site before 2027-03-31 24:00. Contest track: AI short video under 5 min or mid/long video 5 min+, preliminary round, themed semifinal, then hackathon final. Collection track: submit 3-5 selected episodes.
+- 官方入口：https://hd3.jstv.com/zijinaigc/
+- 来源：https://hd3.jstv.com/zijinaigc/
+- 备注：Official site checked 2027-01-01: submissions open until 2027-03-31 24:00, judging Apr-May 2027, awards ceremony May 2027 in Nanjing. Organizers: Jiangsu Broadcasting, Nanjing Jiangbei New Area committee and Douyin Group, with CCTV special guidance. Entry fee not stated on official page (unknown).
+
+### Runway AI 电影节 2027
+
+- 平台：Runway · 类型：contest · 状态：active · 截止：2027-04-05 · 最后核实：2027-01-01
+- 奖金池/分成：Film track USD 127,000 cash: Grand Prix USD 50,000 + 1,000,000 Runway credits, Gold USD 25,000 + 500,000 credits, Silver USD 10,000 + 500,000 credits, Honoree 2 x USD 5,000, Merit 5 x USD 1,000, each with credits (official site).
+- 资格门槛：Short films 3-10 minutes that tell a complete story in any genre and incorporate AI-generated video. Age/region limits and entry fee not stated on the official homepage read (unknown); see official terms.
+- 参与方式：Submit via the official festival site (film track: aif.runway.com/submit/film) by April 5, 2027 12:00 PM ET. Advertising, Gaming, Design and Fashion tracks also listed on the official site.
+- 官方入口：https://aif.runway.com/
+- 来源：https://aif.runway.com/
+- 备注：Official site checked 2027-01-01: submissions close April 5, 2027 12:00 PM ET, judging spring 2027, festival June/July 2027 (New York June 10, Tokyo July 2, Los Angeles TBA). Non-film track prize amounts not shown on homepage read (unknown).
 
 ### 哔哩哔哩创作激励计划
 
@@ -675,6 +689,36 @@ English: [README.md](README.md)
 - 官方入口：https://studio.dobogo.app/awards/en/
 - 来源：https://studio.dobogo.app/awards/en/
 - 备注：AI required. Audience picks carry most weight each round; choosing exclusive release means taking down copies elsewhere. Real people, unlicensed music/characters, and excessively violent or explicit content are banned. Deadline 2026-12-30 23:59 Pacific Time per official FAQ (rechecked 2026-12-30, no extension). Marked ended 2026-12-31: deadline 2026-12-30 23:59 Pacific has passed and no extension was found on the official page.
+
+### 番茄小说 2026 作家福利（全勤奖、星火计划、品质奖）
+
+- 平台：Fanqie Novel · 类型：incentive · 状态：ended · 截止：2026-12-31 · 最后核实：2027-01-01
+- 奖金池/分成：未公布（null）
+- 资格门槛：Signed, exclusive, first-published original long-form web novels on Fanqie. Attendance award tiers depend on monthly valid update volume and listening/reading revenue share thresholds; see official rules.
+- 参与方式：No separate application for the 2026 benefits edition: qualifying signed works are paid automatically with monthly royalties, per the official announcement.
+- 官方入口：https://fanqienovel.com/writer/zone/article/7681617764179509273
+- 来源：https://fanqienovel.com/writer/zone/article/7681617764179509273?share_token=6d678709-7c98-48cc-a0a1-7a1fd5facc37 · https://www.liezhe.com/fanqie-xiaoshuo/
+- 备注：Official announcement states the 2026 benefits edition runs Sep 2026 to 2026-12-31 24:00. Per-work award amounts vary by tier; no single prize pool is published, so prizePool is null. Rechecked 2026-12-31: official announcement still states the 2026 edition ends 2026-12-31 24:00; no 2027 extension found, so it stays active until the deadline passes. Ended 2027-01-01: official announcement rechecked, 2026 edition validity ran to 2026-12-31 24:00 with no extension announced.
+
+### ReelFlix AI 竖屏短剧大赛
+
+- 平台：ReelFlix · 类型：contest · 状态：ended · 截止：2026-12-31 · 最后核实：2027-01-01
+- 奖金池/分成：USD 105,000 cash: 1st $50,000 / 2nd $30,000 / 3rd $20,000 plus 5 runner-up prizes of $1,000; top 3 also get 24-month distribution deals (80%/70%/70% revenue to creator), winner premieres on ReelFlix front page (official page)
+- 资格门槛：18+, worldwide where legal, solo or team (one named lead receives prize), up to 3 series per creator/team; original AI-made vertical drama, at least 20 clips of about 90 seconds (9:16, 720p+); main prizes require 40+ episodes, 60 ideal; English audio or English subtitles on every episode; series must not be a ReelFlix original or have won another competition
+- 参与方式：Submit free via the official entry form with one no-sign-in link (Drive/Dropbox/Vimeo/unlisted YouTube playlist) containing all clips, plus title/genre/language/summary and AI tools used; link must stay live until winners announced 2027-03-01; finalists 2027-02-15
+- 官方入口：https://reelflix.app/competition
+- 来源：https://reelflix.app/competition
+- 备注：AI required: generative AI must create the pictures (and voices/music if present); live-action series ineligible. Deadline timezone not stated on official page (unknown). Entrants keep ownership but grant ReelFlix free distribution/promotion rights. Rechecked 2026-12-31 on official page: entries still close 2026-12-31, no extension announced. Ended 2027-01-01: official page rechecked, entries were open until 2026-12-31 with no extension; finalists 2027-02-15, winners 2027-03-01.
+
+### Slapjam #4 AI 游戏 Jam（48 小时）
+
+- 平台：itch.io / Slapjam · 类型：contest · 状态：ended · 截止：2026-12-31 · 最后核实：2027-01-01
+- 奖金池/分成：USD 500 cash (1st $150, 2nd $100, 3rd $60, 4th $40, 5th $25, Best Theme $125, can stack with placement) plus sponsor credits/memberships (official jam page)
+- 资格门槛：Build a mobile-portrait browser game (aim 720x1280, touch controls) during the 48h window using AI tools; solo, teams and autonomous AI entrants welcome; theme revealed at start
+- 参与方式：Join on itch.io and upload an HTML5 .zip with index.html at top level ticked 'played in browser' before 2026-12-31 15:00 UTC; judging ends 2027-01-07
+- 官方入口：https://itch.io/jam/slapjam-ai-4
+- 来源：https://itch.io/jam/slapjam-ai-4
+- 备注：AI required. Runs 2026-12-29 15:00 UTC to 2026-12-31 15:00 UTC. Theme: "10 Seconds" (announced on official jam page). Rechecked 2026-12-31 on official jam page: submissions still close 2026-12-31 15:00 UTC, no extension. Ended 2027-01-01: official jam page rechecked, submission is closed and voting is in progress (judging ends 2027-01-07).
 
 ### 2026 百度创作者大赛
 

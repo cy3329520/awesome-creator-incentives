@@ -54,9 +54,10 @@ test('renderTable includes every program once', () => {
   assert.equal(table.trim().split('\n').length, data.programs.length + 2);
 });
 
-test('expiringWithin finds the Fanqie 2026 deadline and excludes ended', () => {
+test('expiringWithin finds near deadlines and excludes ended', () => {
   const list = expiringWithin(data.programs, 30, TODAY);
-  assert.ok(list.some((p) => p.id === 'fanqie-writer-benefits-2026' && p.daysLeft === 14));
+  assert.ok(list.some((p) => p.id === 'omni-tokyo-ai-film-festival-2027' && p.daysLeft === 15));
+  assert.ok(!list.some((p) => p.id === 'fanqie-writer-benefits-2026'));
   assert.ok(list.every((p) => p.status !== 'ended'));
   const wide = expiringWithin(data.programs, 60, TODAY);
   assert.ok(wide.some((p) => p.id === 'petit-planet-creator-incentive-s1'));
