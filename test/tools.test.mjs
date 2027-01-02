@@ -56,7 +56,8 @@ test('renderTable includes every program once', () => {
 
 test('expiringWithin finds near deadlines and excludes ended', () => {
   const list = expiringWithin(data.programs, 30, TODAY);
-  assert.ok(list.some((p) => p.id === 'omni-tokyo-ai-film-festival-2027' && p.daysLeft === 15));
+  assert.ok(list.some((p) => p.id === 'taptap-maker-creator-incentive-phase-2' && p.daysLeft === 17));
+  assert.ok(!list.some((p) => p.id === 'omni-tokyo-ai-film-festival-2027'));
   assert.ok(!list.some((p) => p.id === 'fanqie-writer-benefits-2026'));
   assert.ok(list.every((p) => p.status !== 'ended'));
   const wide = expiringWithin(data.programs, 60, TODAY);
